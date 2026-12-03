@@ -192,3 +192,5 @@ Dola|com.larus.wolf
 Tumblr|com.tumblr
 Android System SafetyCore|com.google.android.safetycore
 XX88|org.chromium.webapk.a795b283ac4f8eb2b_v2
+Timo Lite|com.hwsj.lite
+Game Center|com.nearme.gamecenter
