@@ -182,3 +182,13 @@ TV|jp.co.fsi.fs1seg
 au Initial Setting|com.kddi.android.auinitialsetting
 au Settings Menu|com.kddi.android.au_setting_menu
 Android Developer Verifier|com.google.android.verifier
+Android System Key Verifier|com.google.android.contactkeys
+vivolive|com.vivolive.app
+Kachi|chat.bithouse.kachi
+Tango|com.sgiggle.production
+#HD Video Downloader & Home|com.hdvideo.xdownloader.fastsave.xvideoplayer
+VOVO|com.vovo.shopping
+Dola|com.larus.wolf
+Tumblr|com.tumblr
+Android System SafetyCore|com.google.android.safetycore
+XX88|org.chromium.webapk.a795b283ac4f8eb2b_v2
