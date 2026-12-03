@@ -181,3 +181,4 @@ TV|jp.co.fsi.fs1seg
 遠隔操作サポート|jp.co.optim.oru
 au Initial Setting|com.kddi.android.auinitialsetting
 au Settings Menu|com.kddi.android.au_setting_menu
+Android Developer Verifier|com.google.android.verifier
