@@ -5368,3 +5368,470 @@ magazines|com.google.android.apps.magazines
 lvoverseas|com.lemon.lvoverseas
 bili|tv.danmaku.bili
 candycrushsaga|com.king.candycrushsaga
+docomo location information|jp.co.nttdocomo.lcsapp
+Content Service|com.lge.gallery.contentservice
+Font Server|com.hy.system.fontserver
+Setup Wizard|com.android.LGSetupWizard
+Remote Initialization Service|com.nttdocomo.android.wipe
+Qualcomm Mobile Security|com.qualcomm.qti.qms.service.telemetry
+docomo LIVE UX backup|com.nextbit.app
+Weather Service|com.lge.sizechangable.weather.platform
+dphoto|com.nttdocomo.android.photocollection
+White|com.lge.theme.white
+EllieService|com.lge.ellievision
+Docs|com.google.android.apps.docs.editors.docs
+LG System Server|com.lge.systemservice
+ローソン|jp.co.lawson.android
+App Updates|com.lge.appbox.client
+スケジュール/メモ・トルカ同期|com.nttdocomo.android.databackup
+ScreenLockService|com.nttdocomo.android.screenlockservice
+360 Video|com.lge.vrplayer
+FeliCaRemoteLock|com.nttdocomo.android.felicaremotelock
+LGPackageInstaller|com.lge.appbox.installer
+iコンシェル|com.nttdocomo.android.iconcier
+Software Update|com.lge.android.atservice
+Remote support service|com.rsupport.rsperm.ntt
+ThemeInstaller|com.lge.themeinstaller
+Osaifu-Keitai WebPlugin Setup|com.felicanetworks.mfw.a.boot
+Osaifu-Keitai WebPlugin|com.felicanetworks.mfw.a.main
+Sheets|com.google.android.apps.docs.editors.sheets
+Slides|com.google.android.apps.docs.editors.slides
+Camera|com.lge.camera
+Touch control areas|com.lge.touchcontrol
+dメニュー|com.nttdocomo.android.dmenu2
+dポイントクラブ|com.nttdocomo.android.dpoint
+SetupView|com.lge.LGSetupView
+Home selector|com.lge.homeselector
+Schedule & Memo|com.nttdocomo.android.schedulememo
+DcmWapPushHelper|com.nttdocomo.android.pf.dcmwappush
+GnssTest 1.2|com.lge.gnsstest
+My docomo|com.nttdocomo.android.mydocomo
+my daiz|com.nttdocomo.android.mascot
+DecomeEmojiManager|jp.co.omronsoft.android.decoemojimanager_docomo
+あんしんフィルター for docomo|jp.co.nttdocomo.anshinmode
+TV|com.lge.oneseg
+docomo Application Manager Init.|com.nttdocomo.android.applicationmanagersub
+コンテンツ表示（iコンシェル）|com.nttdocomo.android.iconcier_contents
+d払い|com.nttdocomo.keitai.payment
+Home Theme - LG|com.lge.launcher2.theme.optimus
+ToruCa|com.nttdocomo.android.toruca
+Device setup|com.google.android.apps.work.oobconfig
+LIA SmartDoctor Engine|com.lge.ia.task.smartcare
+Accessibility|com.android.settingsaccessibility
+docomo service|com.nttdocomo.android.docomoset
+Media server|com.lge.smartshare
+docomo Application Manager|com.nttdocomo.android.applicationmanager
+Lock Screen Settings|com.lge.lockscreensettings
+360 Image Wallpaper|com.lge.gallery.vr.wallpaper
+APN switching control|com.nttdocomo.android.apnsw
+docomo LIVE UX|com.nttdocomo.android.dhome
+dmarket|com.nttdocomo.android.store
+Instruction Manual|jp.co.ise.l03k.instructionmanual
+Instagram|com.instagram.android
+AUTO-GPS|com.nttdocomo.android.atf
++Message|com.nttdocomo.android.msg
+Software update|com.nttdocomo.android.osv
+Osaifu-Keitai TSM Proxy|com.nttdocomo.osaifu.tsmproxy
+bootstart_DoCoMoInitializationSample|com.nttdocomo.android.BootCompleteInitialization
+d book MyShelf DL|jp.co.nttdocomo.dbook
+GNSS LOG LEVEL SETTING|com.lge.gnsslogsetting
+マネレコ|com.nttdocomo.android.moneyrecord
+遠隔ｻﾎﾟｰﾄ|com.rsupport.rs.activity.ntt
+LGMapUI|com.lge.lgmapui
+SmartWorld|com.lge.lgworld
+Game Launcher|com.lge.gamelauncher
+App crash report|com.nttdocomo.android.bugreport
+Mobile FeliCa Client|com.felicanetworks.mfc
+Osaifu-Keitai Setting Application|com.felicanetworks.mfs
+Jspeak|com.nttdocomo.android.voicetranslation
+LG WFDS Services|com.lge.wfds.service.v3
+Video Wallpaper|com.lge.video.vr.wallpaper
+LG GNSS 2.1.4|com.lge.gnsspostest
+Capture to bottom|com.lge.nextcapture
+地図アプリダウンローダ|jp.dmapnavi.navi02
+Terms of Use for LG apps|com.lge.eula
+SRTC|com.lge.srtc
+Tasks Storage|com.lge.task
+AKTアプリ|com.nttdocomo.android.kittingmanager
+Twitter|com.twitter.android
+DcmIpPushAggregator|com.nttdocomo.android.pf.dcmippushaggregator
+Weather Theme|com.lge.sizechangable.weather.theme.optimus
+Suguden|com.nttdocomo.android.phonemotion
+Home|com.lge.launcher3
+docomo cloud settings|com.nttdocomo.android.cloudset
+Anshin Security|com.nttdocomo.android.anshinsecurity
+RunningTaskBar|com.lge.appwidget.runningtaskbar
+Phone|com.android.dialer
+Gallery|com.android.gallery3d
+BridgingLauncher|jp.co.nttdocomo.bridgelauncher
+AIR TEST SETTING|com.lge.gnss.airtest
+LG P2p Service|com.lge.wifi.p2p
+Bluetooth|com.lge.bluetoothsetting
+iDアプリ|jp.id_credit_sp.android
+ANT HAL Service|com.dsi.ant.server
+LG Face Recognition|com.lge.faceglance.trustagent
+Update center|com.lge.updatecenter
+docomo location information (sub)|jp.co.nttdocomo.lcsappsub
+File sharing|com.lge.smartsharepush
+Wallpaper & theme|com.lge.lgcontentsetting
+ThemeService|com.lge.themeservice
+File Manager|com.lge.filemanager
+Collage Wallpapers|com.lge.gallery.collagewallpaper
+docomo Authenticator|com.nttdocomo.android.accountauthenticator
+d ACCOUNT setting|com.nttdocomo.android.idmanager
+Moji-Henshu|com.nttdocomo.android.voiceeditor
+LG System Resources|com.lge
+マクドナルド|jp.co.mcdonalds.android
+Osaifu-Keitai UIM Settings|com.nttdocomo.android.offhostcontrol
+Provision|com.lge.hotspotprovision
+Content lock|com.lge.privacylock
+FOTA Update|com.lge.lgfota.permission
+Emergency mode|com.nttdocomo.android.epsmodecontrol
+Weather|com.lge.sizechangable.weather
+com.android.server.NetworkPermissionConfig|com.android.networkstack.permissionconfig
+docomo Data Copy|com.nttdocomo.android.sdcardbackup
+NFC settings|com.lge.NfcSettings
+Screen recording|com.lge.gametools.gamerecorder
+DcmAccountWipeService|com.nttdocomo.android.accountwipe
+Wallpaper|com.lge.wallpaperpicker
+NfcLock|com.lge.nfclock
+License Provider|com.lge.eulaprovider
+LG IMS|com.lge.ims
+LDB|com.lge.mlt
+データ保管BOX|com.nttdocomo.android.cloudstorageservice
+Smart Doctor|com.lge.phonemanagement
+Video|com.lge.videoplayer
+SmartDoctorWebView|com.lge.smartdoctor.webview
+Wi-Fi|com.lge.wifisettings
+Gｶﾞｲﾄﾞ番組表DL|com.ipg.gguide.dcm_app.android
+Disaster kit|jp.co.nttdocomo.saigaiban
+Quick Video Editor|com.lge.videostudio
+Osaifu-Keitai app|com.felicanetworks.mfm.main
+LG Face Recognition|com.lge.faceglance.enrollment
+Emergency mode|com.nttdocomo.android.epshome
+LocDCMPD|com.android.locdcmpd
+Osusume hint|com.nttdocomo.android.devicehelp
+iWnn IME|jp.co.omronsoft.iwnnime.ml
+Audio Recorder|com.lge.hifirecorder
+SecCamService|com.qualcomm.qti.seccamservice
+Memories album|com.lge.cic.eden.service
+Audio picker|com.lge.musicpicker
+DOCOMO Initialization|com.nttdocomo.android.initialization
+Equalizer|com.lge.equalizer
+docomo mail|jp.co.nttdocomo.carriermail
+Area Mail|com.nttdocomo.android.areamail
+Clock|com.lge.clock
+LG Connectivity Service|com.lge.leccp
+Music|com.lge.music
+QLens|com.lge.qlens
+LIA Informant|com.lge.ia.task.informant
+Gaming|com.lge.gametuner
+Omakase Lock|com.nttdocomo.android.remotelock
+LGInstallService|com.lge.lginstallservies
+SnapPage|com.lge.snappage
+ServiceMenu|com.lge.servicemenu
+Draw chat|com.lge.livemessage
+d Healthcare|com.nttdocomo.android.dhealthcare
+Amazon Kindle|com.amazon.kindle
+QMemo+|com.lge.qmemoplus
+Xperia System Server|com.sonymobile.xperiasystemserver
+Cân bằng trắng|com.sonymobile.whitebalance
+au Initial Setting|com.kddi.android.auinitialsetting
+Cinema Pro|com.sonymobile.cinemapro
+sunlight-booster|com.sonymobile.sunlightbooster
+Hệ thống phụ 2|com.sonymobile.gameenhancer.api
+Bố cục bàn phím quốc tế|com.sonymobile.android.externalkeyboard
+Sạc không dây|com.sonymobile.wirelesschargemanager
+Cài đặt hiển thị|com.sonymobile.displaybooster
+Call of Duty|com.activision.callofduty.shooter
+Màn hình ngoài|com.sonymobile.extmonitorapp
+Service Menu|com.sonyericsson.android.servicemenu
+Game enhancer|com.sonymobile.gameenhancer
+Cài đặt âm thanh|com.sonyericsson.soundenhancement
+Adreno Graphics Drivers|com.qualcomm.qti.gpudrivers.kona.api30
+Dolby Atmos|com.dolby.daxappui
+Vỏ bảo vệ Phong cách|com.sonymobile.coverapp2
+Trình chỉnh sửa video|com.sonymobile.moviecreator
+Tiện ích con đồng hồ|com.sonymobile.advancedwidget.clock
+ServiceMenu-Overlay-Variant|com.sonyericsson.android.servicemenu.product.res.overlay.japan
+Japanese keyboard layout|com.sonymobile.android.externalkeyboardjp
+au Disaster Measures|com.kddi.disasterapp
+Hình nền|com.sonymobile.wallpaperpicker
+Xperia Enterprise Service|com.sonymobile.enterprise.service
+Xperia Lounge Japan|com.sonyericsson.androidapp.sehome
+Ảnh chân dung tự chụp|com.sonymobile.addoncamera.portraitselfie
+Xperia VH Service|com.sonymobile.xvrservice
+Unsupported Headset Notifier|com.sonyericsson.unsupportedheadsetnotifier
+Aptx Notifier|com.sonymobile.aptx.notifier
+Phản chiếu MH|com.sonymobile.tvout.wifidisplay
+ServiceMenu-Overlay-Product|com.sonyericsson.android.servicemenu.product.res.overlay.pdx203
+ToF/RGBC sensor test|com.sonymobile.smtofrgbc
+遠隔操作サポート|jp.co.optim.oru
+Update service|com.sonyericsson.mtp.extension.update
+Hệ thống Wi-Fi|com.sonymobile.wifi
+Media Extension Provider|com.sonymobile.providers.media
+Xperia wallpaper|com.sonymobile.wallpaper.pdx203
+daxService|com.dolby.daxservice
+uicc-detection|com.sonymobile.uiccdetection
+Điều khiển đèn nền thông minh|com.sonymobile.intelligent.backlight
+Dịch vụ điện thoại|com.sonymobile.telephony.extension
+Chức năng đa nhiệm|com.sonymobile.gameenhancer.browser
+IntelligentObserver|com.sonymobile.intelligent.observer
+AppServices|com.aura.oobe.kddi
+au PAY|jp.auone.wallet
+OMA Client Provisioning|com.sonyericsson.android.omacp
+Màn hình chính đơn giản|com.sonymobile.simplehome
+Play Auto Installs SOG01|android.autoinstalls.config.sony.xperia
++Message(SMS)|com.kddi.android.cmail
+Bổ trợ camera Xperia™|com.sonymobile.camera.addon.permission
+Xperia Assist|com.sonymobile.assist_light
+acu|com.qualcomm.qtil.aptxacu
+als|com.qualcomm.qtil.aptxals
+Hướng dẫn cài đặt|com.sonyericsson.setupwizard
+Dịch vụ Xperia|com.sonymobile.xperiaservices
+Cài đặt màn hình khóa|com.sonyericsson.lockscreen.uxpnxt
+Ứng dụng Chăm sóc pin|com.sonymobile.smartcharger
+Ảnh toàn cảnh|com.sonyericsson.android.camera3d
+Chế độ STAMINA|com.sonymobile.superstamina
+データお預かり|com.kddi.android.mamoru
+Cửa sổ bật lên (thông tin)|com.sonymobile.freeformcontroller.notificationui
+Kết nối thông minh|com.sonymobile.smartnetworkengine.ext
+Cảm biến bên|com.sonymobile.sidesenseapp
+My au|com.kddi.cs.app001
+DeviceSecurityService|com.sonymobile.devicesecurity.service
+devicemonitor|com.sonyericsson.devicemonitor
+Xperia Enterprise|com.sonymobile.enterprise
+Chế độ khẩn cấp|com.sonymobile.emergencymode
+爆走ドリフターズ|com.tencent.qqspmi
+Hệ thống phụ|com.sonymobile.gameenhancer.monitor
+Camera common|com.sonymobile.cameracommon
+Khuôn mặt tin cậy|com.android.facelock
+Cập nhật phần mềm|com.sonyericsson.updatecenter
+au Market|com.kddi.market
+Màn hình Chính  Xperia|com.sonymobile.launcher
+Cửa sổ bật lên|com.sonymobile.freeformcontroller
+MTP extension service|com.sonyericsson.mtp
+MultiWindowController|com.sonymobile.multiwindowcontroller
+Photography Pro|com.sonymobile.photopro
+Cài đặt NFC/Osaifu-Keitai|com.sonymobile.nfc.clfstate
+Chất lượng phát lại không dây|com.sonyericsson.wirelessplaybackquality
+Xử lý cuộc gọi thông minh|com.sonymobile.intelligent.gesture
+au Area Quality Information Reporting Function|com.kddi.android.checker_android
+Cài đặt|com.sonyericsson.settings
+Kiểm soát nhiệt|com.sonyericsson.psm.sysmonservice
+Cài đặt cuộc gọi|com.sonymobile.supplementallyservice.kddi
+Application Prediction Engine|com.sonymobile.appprediction
+スポットリスト|jp.sony.spot.sp
+External Service|com.kddi.selfcare.external
+Creator Mode Controller|com.sonymobile.creatormodectrl
+TransmitPowerService|com.sonymobile.transmitpower
+btidd|com.sonymobile.btidd
+au Selfcare|com.kddi.selfcare.client
+In Device Diagnostics|com.sonyericsson.idd.agent
+Camera|com.sonyericsson.android.camera
+Nhạc|com.sonyericsson.music
+Kết nối USB|com.sonyericsson.usbux
+pip|com.sonymobile.pip
+Reader by Sony|com.sony.drbd.reader.other.jp
+Xperia Device Actions|com.sonymobile.xperiadeviceactions
+Xperiaカバー|com.sonymobile.xperia.cover
+Xperia使いこなしガイド|com.sonymobile.xperia.guide
+あんしんフィルター for au|jp.netstar.familysmile
+Operator Location Service|com.sonymobile.gps.locationattribution
+Chuyển giữa nhiều cửa sổ|com.sonymobile.dualdrive
+au Wi-Fi Connect|com.kddi.android.au_wifi_connect2
+Trạng thái thẻ SIM|com.sonymobile.simlock.kddiremotesimlock
+Trình lựa chọn công cụ tìm kiếm|com.google.android.apps.setupwizard.searchselector
+Kết nối thông minh|com.sonymobile.smartnetworkengine
+TV|jp.co.fsi.fs1seg
+QCC|com.qualcomm.qti.qdma
+LTE Broadcast Manager|com.qti.ltebc
+Maintenance menu|com.sonyericsson.maintenancemenu
+Cài đặt chất lượng hình ảnh|com.sonymobile.colorgamut
+auｽﾏｰﾄﾊﾟｽ|com.kddi.android.smartpass
+QCC-AUTHMGR|com.qualcomm.qti.qccauthmgr
+au Settings Menu|com.kddi.android.au_setting_menu
+als|com.qualcomm.qtil.aptxui
+fota update service|com.sonymobile.mtp.extension.fotaupdate
+Rung Sinh Động|com.sonymobile.mediavibration
+Bộ điều khiển kh.dây cho PS5 và PS4|com.sonymobile.dualshockmanager
+Kiểm tra quyền chia sẻ kết nối mạng|com.sonyericsson.tetherentitlementcheck
+RemoteUnlockService|com.sonymobile.simlock.service
+取扱説明書|com.somc.sog01.onlinemanual
+Hiệu ứng sáng tạo|com.sonyericsson.android.addoncamera.artfilter
+soundrecorder|com.vivo.soundrecorder
+provider|com.vivo.weather.provider
+vivo|com.google.android.networkstack.overlay.vivo
+autobootcontroller|com.mediatek.autobootcontroller
+smartmultiwindow|com.vivo.smartmultiwindow
+setupwizard|com.vivo.setupwizard
+deltadiff|com.focaltech.deltadiff
+easyshare|com.vivo.easyshare
+abe|com.vivo.abe
+epm|com.vivo.epm
+pem|com.vivo.pem
+sps|com.vivo.sps
+desktopstickers|com.vivo.desktopstickers
+appfilter|com.vivo.appfilter
+widgetweather|com.vivo.widgetweather
+hiboard|com.vivo.hiboard
+floatingball|com.vivo.floatingball
+sensortest|com.focaltouchscreen.sensortest
+compass|com.vivo.compass
+noisev2|com.ilitek.touchscreen.noisev2
+crontab|com.vivo.crontab
+musicwidgetmix|com.vivo.musicwidgetmix
+fingerprintengineer|com.vivo.fingerprintengineer
+vrro|android.overlay.vrro
+uiengine|com.funtouch.uiengine
+icnl9911c|com.touchscreen.chipone.icnl9911c
+weather|com.vivo.weather
+website|com.vivo.website
+bbkmusic|com.android.bbkmusic
+deltadiff|com.nt36xxxtouchscreen.deltadiff
+updater|com.bbk.updater
+gamecube|com.vivo.gamecube
+mptest|com.nttouchscreen.mptest
+ewarranty|com.vivo.ewarranty
+pushservice|com.vivo.pushservice
+smartshot|com.vivo.smartshot
+floatingcloud|com.vivo.livewallpaper.floatingcloud
+overlay|com.android.cellbroadcastservice.overlay
+upnpserver|com.vivo.upnpserver
+tptest3X|com.ilitek.touchscreen.tptest3X
+chipone|com.touchscreen.chipone
+cloud|com.bbk.cloud
+timerwidget|com.vivo.timerwidget
+theme|com.bbk.theme
+scanner|com.vivo.scanner
+simpleiconthemeres|com.vivo.simpleiconthemeres
+wallpaper|com.vlife.vivo.wallpaper
+aiengine|com.vivo.aiengine
+daemonService|com.vivo.daemonService
+ringclip|com.ringclip
+engineermode|com.iqoo.engineermode
+imanager|com.vivo.imanager
+cota|com.vivo.cota
+game|com.vivo.game
+devices|android.autoinstalls.config.vivo.devices
+logsystem|com.bbk.iqoo.logsystem
+SmartKey|com.vivo.SmartKey
+engineercamera|com.vivo.engineercamera
+threegestural|com.android.internal.systemui.navbar.threegestural
+faceui|com.vivo.faceui
+videoeditor|com.vivo.videoeditor
+bbklog|com.android.bbklog
+unionpay|com.vivo.unionpay
+feedback|com.vivo.feedback
+networkstate|com.vivo.networkstate
+magazine|com.vivo.magazine
+VideoPlayer|com.android.VideoPlayer
+doubletimezoneclock|com.vivo.doubletimezoneclock
+vivotheme|com.android.theme.icon.vivotheme
+getdata|com.nttouchscreen.getdata
+globalsearch|com.vivo.globalsearch
+gnssdebugreport|com.mediatek.gnssdebugreport
+networkimprove|com.vivo.networkimprove
+audiofx|com.vivo.audiofx
+cleanspeed|com.vivo.widget.cleanspeed
+resources|com.bbk.theme.resources
+vivo_noise|com.touchscreen.chipone.vivo_noise
+multinlp|com.vivo.multinlp
+carrierlocation|com.vivo.carrierlocation
+wifiengineermode|com.vivo.wifiengineermode
+upslide|com.vivo.upslide
+gallery|com.vivo.gallery
+notes|com.vivo.notes
+omacp|com.vivo.omacp
+gamewatch|com.vivo.gamewatch
+share|com.vivo.share
+customtool|com.vivo.customtool
+minscreen|com.vivo.minscreen
+FMRadio|com.vivo.FMRadio
+vivoresrro|android.overlay.vivoresrro
+location|com.amap.android.location
+doubleinstance|com.vivo.doubleinstance
+appstore|com.vivo.appstore
+fingerprintui|com.vivo.fingerprintui
+browser|com.vivo.browser
+office|com.yozo.vivo.office
+assistant|com.vivo.assistant
+calculator|com.vivo.calculator
+gallery|com.vivo.widget.gallery
+rcs|com.gsma.rcs
+account|com.bbk.account
+ablock|com.mintgames.schuman.ablock
+zalopay|vn.com.vng.zalopay
+toppay|com.beeasy.toppay
+Khóa màn hình|com.coloros.onekeylockscreen
+Roblox VN|com.roblox.client.vnggames
+EVN CSKH|com.evn.cskh.vn
+OneTrace|com.oplus.onetrace
+Roblox|com.roblox.client
+Google Podcasts|com.google.android.apps.podcasts
+Discord|com.discord
+Cửa hàng chủ đề|com.oplus.themestore
+Crafting and Building|com.mmircil.cnb2
+Eid-Service|com.oplus.eid
+Dịch vụ mạng|com.oplus.nas
+Dịch vụ Log|com.oplus.olc
+Tom Biết Nói Của Tôi|com.outfit7.mytalkingtomfree
+Home Credit|vn.homecredit.capp
+CellularQoe|com.oplus.cellularqoe
+Bump|co.amo.android.location
+Lavo|com.lavo.run.and
+Nhận dạng các số không xác định|com.ted.number
+Trang bìa|com.oplus.keyguard.personality.clocks
+Timo Lite|com.hwsj.lite
+VNeTraffic|com.ots.c08.vnetraffic
+BorderPreSearch|com.oplus.tai.borderpresearch
+Camera Extensions Service|com.android.oemextensions
+Ấn đúp nút Nguồn|com.oplus.doublewake.settings
+Green SM|com.gsm.customer
+MediaTurbo|com.oplus.mediaturbo
+Cổ điển|com.oplus.keyguard.clock.base
+DramaGo|com.dramago.playview
+Quà tặng VIP|mwg.tgdd.loyalty
+NtnSatApp|vendor.qti.data.ntnsatapp
+Multi Windows|com.oplus.pscanvas
+vivolive|com.vivolive.app
+Ghi chú|com.coloros.note
+Trung tâm tài khoản|com.oplus.account
+Security events|com.oplus.securityguard
+PopUp|cn.gem.android
+Lịch|com.oplus.calendar
+Kachi|chat.bithouse.kachi
+Tài liệu|andes.oplus.documentsreader
+BeaconLink|com.oplus.beaconlink
+Tiện ích|com.oplus.keyguard.style.widgets
+StdSP Core|com.oplus.stdsp
+Tango|com.sgiggle.production
+FE ONLINE 2.0|com.fecredit.feonline
+asmsdk|com.fido.fido2client
+runtime|com.oplus.sandbox.runtime
+Cốc Cốc|com.coccoc.trinhduyet
+#HD Video Downloader & Home|com.hdvideo.xdownloader.fastsave.xvideoplayer
+VOVO|com.vovo.shopping
+Chặn và lọc|com.oplus.blacklistapp
+OwkService|com.oplus.owkservice
+OplusVirtualComm|com.oplus.virtualcomm
+Tumblr|com.tumblr
+HPO|vn.com.hdsaison.hpo
+XX88|org.chromium.webapk.a795b283ac4f8eb2b_v2
+Chế độ ngoài trời|com.oplus.riderMode
+WifiQoe|com.oplus.tai.wifiqoe
+Dịch vụ Google Play Protect|com.google.android.odad
+Khung dịch vụ InstantWeb|com.nearme.instant.platform
+Công cụ dịch vụ AI|com.oplus.aiunit
+PostEffect|com.oplus.blur
+DSF|com.oplus.ndsf
+Device Policy|com.google.android.apps.work.clouddpc
+Cổng chia sẻ nội dung|com.oplus.contentportal
+Mã vùng điện thoại|com.oplus.phonenoareainquire
+Thiết bị của tôi|com.heytap.mydevices
+Mobile Services|com.heytap.htms
+OPPO Store|com.heytap.mall
+OPPO của tôi|com.oplus.member
+OBrain|com.oplus.obrain
+ACB ONE|mobile.acb.com.vn
+NfcEngineerTest|com.oplus.nfcengineertest
