@@ -1,18 +1,18 @@
-talkingflashcards_new|ai.mybuddy.talkingflashcards_new
+Buddy|ai.mybuddy.talkingflashcards_new
 Tài liệu|andes.oplus.documentsreader
-Android System|android
+Hệ thống Android|android
 overlay|android.aosp.overlay
 telephony|android.aosp.overlay.telephony
+android.auto_generated_characteristics_rro|android.auto_generated_characteristics_rro
+android.auto_generated_rro__|android.auto_generated_rro__
+android.auto_generated_rro_product__|android.auto_generated_rro_product__
+android.auto_generated_rro_vendor__|android.auto_generated_rro_vendor__
 Device configuration|android.autoinstalls.config.oppo
 ConfigAPK|android.autoinstalls.config.samsung
 Play Auto Installs SOG01|android.autoinstalls.config.sony.xperia
 devices|android.autoinstalls.config.vivo.devices
 android.autoinstalls.config.Xiaomi.model|android.autoinstalls.config.Xiaomi.model
 qssi|android.autoinstalls.config.Xiaomi.qssi
-android.auto_generated_characteristics_rro|android.auto_generated_characteristics_rro
-android.auto_generated_rro_product__|android.auto_generated_rro_product__
-android.auto_generated_rro_vendor__|android.auto_generated_rro_vendor__
-android.auto_generated_rro__|android.auto_generated_rro__
 android.connectivity.base.overlay|android.connectivity.base.overlay
 overlay|android.deviceandroidconfig.config.overlay
 android.edo.overlay|android.edo.overlay
@@ -58,7 +58,7 @@ app.morphe.android.youtube|app.morphe.android.youtube
 app.revanced.android.gms|app.revanced.android.gms
 app.revanced.android.youtube|app.revanced.android.youtube
 animal|bini.games.kids.care.virtual.hospital.pet.animal
-sandbox3d|blumgames.noob.sandbox3d
+Noob Sandbox 3D|blumgames.noob.sandbox3d
 mygrumpy|br.com.tapps.mygrumpy
 Kachi|chat.bithouse.kachi
 PopUp|cn.gem.android
@@ -85,19 +85,19 @@ avatarpicker|com.android.avatarpicker
 backupconfirm|com.android.backupconfirm
 bbklog|com.android.bbklog
 bbkmusic|com.android.bbkmusic
-bips|com.android.bips
-bluetooth|com.android.bluetooth
+Dịch vụ in mặc định|com.android.bips
+Bluetooth|com.android.bluetooth
 com.android.bluetooth.oplus.overlay|com.android.bluetooth.oplus.overlay
 overlay|com.android.bluetooth.overlay
-bluetoothmidiservice|com.android.bluetoothmidiservice
+Bluetooth MIDI Service|com.android.bluetoothmidiservice
 Bookmark Provider|com.android.bookmarkprovider
 browser|com.android.browser
 calendar|com.android.calendar
-calllogbackup|com.android.calllogbackup
+Call Log Backup/Restore|com.android.calllogbackup
 camera|com.android.camera
 Máy ảnh|com.android.camera2
 com.android.camerabigballconfig.overlay|com.android.camerabigballconfig.overlay
-cameraextensions|com.android.cameraextensions
+CameraExtensionsProxy|com.android.cameraextensions
 captiveportallogin|com.android.captiveportallogin
 carrierconfig|com.android.carrierconfig
 com.android.carrierconfig.oplus.overlay|com.android.carrierconfig.oplus.overlay
@@ -113,75 +113,75 @@ cellbroadcastreceiver|com.android.cellbroadcastreceiver
 common|com.android.cellbroadcastreceiver.overlay.common
 cellbroadcastservice|com.android.cellbroadcastservice
 overlay|com.android.cellbroadcastservice.overlay
-certinstaller|com.android.certinstaller
+Trình cài đặt chứng chỉ|com.android.certinstaller
 Chrome|com.android.chrome
 Trình quản lý thiết bị đồng hành|com.android.companiondevicemanager
 com.android.companiondevicemanager.auto_generated_characteristics_rro|com.android.companiondevicemanager.auto_generated_characteristics_rro
 payload|com.android.compos.payload
 resources|com.android.connectivity.resources
 Danh bạ|com.android.contacts
-credentialmanager|com.android.credentialmanager
+Trình quản lý thông tin xác thực|com.android.credentialmanager
 ctsshim|com.android.cts.ctsshim
 ctsshim|com.android.cts.priv.ctsshim
 Themes|com.android.customization.themes
 Trình trợ giúp truy cập gói|com.android.defcontainer
 deskclock|com.android.deskclock
 DeviceAsWebcam|com.android.DeviceAsWebcam
-devicediagnostics|com.android.devicediagnostics
+DeviceDiagnostics|com.android.devicediagnostics
 devicelockcontroller|com.android.devicelockcontroller
 Phone|com.android.dialer
 Tệp|com.android.documentsui
-basic|com.android.dreams.basic
+Chế độ ngủ cơ bản|com.android.dreams.basic
 Trình bảo vệ màn hình ảnh|com.android.dreams.phototable
-dynsystem|com.android.dynsystem
-egg|com.android.egg
+Dynamic System Updates|com.android.dynsystem
+Android Easter Egg|com.android.egg
 email|com.android.email
 EmailPartnerProvider|com.android.email.partnerprovider
 emergency|com.android.emergency
-externalstorage|com.android.externalstorage
+Bộ nhớ ngoài|com.android.externalstorage
 Khuôn mặt tin cậy|com.android.facelock
 services|com.android.federatedcompute.services
 fileexplorer|com.android.fileexplorer
 Gallery|com.android.gallery3d
 backuprestore|com.android.health.connect.backuprestore
 controller|com.android.healthconnect.controller
-osulogin|com.android.hotspot2.osulogin
+OsuLogin|com.android.hotspot2.osulogin
 okgoogle|com.android.hotwordenrollment.okgoogle
 xgoogle|com.android.hotwordenrollment.xgoogle
-htmlviewer|com.android.htmlviewer
+Trình xem HTML|com.android.htmlviewer
 imsserviceentitlement|com.android.imsserviceentitlement
 incallui|com.android.incallui
 overlay|com.android.incallui.overlay
-inputdevices|com.android.inputdevices
+Thiết bị đầu vào|com.android.inputdevices
 miui|com.android.inputsettings.overlay.miui
-intentresolver|com.android.intentresolver
-corner|com.android.internal.display.cutout.emulation.corner
-double|com.android.internal.display.cutout.emulation.double
-hole|com.android.internal.display.cutout.emulation.hole
-tall|com.android.internal.display.cutout.emulation.tall
-waterfall|com.android.internal.display.cutout.emulation.waterfall
-gestural|com.android.internal.systemui.navbar.gestural
+IntentResolver|com.android.intentresolver
+Vết cắt ở góc|com.android.internal.display.cutout.emulation.corner
+Vết cắt kép|com.android.internal.display.cutout.emulation.double
+Vết cắt trên Punch Hole|com.android.internal.display.cutout.emulation.hole
+Vết cắt cao|com.android.internal.display.cutout.emulation.tall
+Vết cắt thác nước|com.android.internal.display.cutout.emulation.waterfall
+Gestural Navigation Bar|com.android.internal.systemui.navbar.gestural
 Gestural Navigation Bar|com.android.internal.systemui.navbar.gestural_extra_wide_back
 Gestural Navigation Bar|com.android.internal.systemui.navbar.gestural_narrow_back
 Gestural Navigation Bar|com.android.internal.systemui.navbar.gestural_wide_back
-threebutton|com.android.internal.systemui.navbar.threebutton
+3 Button Navigation Bar|com.android.internal.systemui.navbar.threebutton
 threegestural|com.android.internal.systemui.navbar.threegestural
-transparent|com.android.internal.systemui.navbar.transparent
+Transparent navigation bar|com.android.internal.systemui.navbar.transparent
 One Handed Mode|com.android.internal.systemui.onehanded.gestural
-keychain|com.android.keychain
+Key Chain|com.android.keychain
 Trình khởi tạo hệ thống|com.android.launcher
 Quickstep|com.android.launcher3
 Setup Wizard|com.android.LGSetupWizard
 localtransport|com.android.localtransport
-fused|com.android.location.fused
+Vị trí được hợp nhất|com.android.location.fused
 LocDCMPD|com.android.locdcmpd
-managedprovisioning|com.android.managedprovisioning
+Thiết lập hồ sơ công việc|com.android.managedprovisioning
 overlay|com.android.managedprovisioning.overlay
 empty_payload|com.android.microdroid.empty_payload
 Tin nhắn|com.android.mms
-Dịch vụ thông tin|com.android.mms.service
+MmsService|com.android.mms.service
 modulemetadata|com.android.modulemetadata
-mtp|com.android.mtp
+Máy chủ MTP|com.android.mtp
 musicfx|com.android.musicfx
 com.android.ncm.overlay.common|com.android.ncm.overlay.common
 networkstack|com.android.networkstack
@@ -209,12 +209,12 @@ gmstelecomm|com.android.overlay.gmstelecomm
 gmstelephony|com.android.overlay.gmstelephony
 systemui|com.android.overlay.systemui
 com.android.overlay.wallpaperconfig|com.android.overlay.wallpaperconfig
-pacprocessor|com.android.pacprocessor
+PacProcessor|com.android.pacprocessor
 com.android.partnerbrowsercustomizations.chromeHomepage|com.android.partnerbrowsercustomizations.chromeHomepage
 com.android.partnerbrowsercustomizations.chromeHomepage.res.overlay_305|com.android.partnerbrowsercustomizations.chromeHomepage.res.overlay_305
 com.android.partnerbrowsercustomizations.example|com.android.partnerbrowsercustomizations.example
 permissioncontroller|com.android.permissioncontroller
-phone|com.android.phone
+Dịch vụ điện thoại|com.android.phone
 com.android.phone.auto_generated_characteristics_rro|com.android.phone.auto_generated_characteristics_rro
 com.android.phone.auto_generated_rro_product__|com.android.phone.auto_generated_rro_product__
 com.android.phone.cust.overlay.miui|com.android.phone.cust.overlay.miui
@@ -223,33 +223,33 @@ common|com.android.phone.overlay.common
 miui|com.android.phone.overlay.miui
 com.android.phone.product.res.overlay.kddi|com.android.phone.product.res.overlay.kddi
 photopicker|com.android.photopicker
-Dịch vụ xử lý in|com.android.printspooler
-blockednumber|com.android.providers.blockednumber
-calendar|com.android.providers.calendar
-contactkeys|com.android.providers.contactkeys
+Print Spooler|com.android.printspooler
+Lưu số điện thoại bị chặn|com.android.providers.blockednumber
+Lưu trữ lịch|com.android.providers.calendar
+ContactsKeys Storage|com.android.providers.contactkeys
 contacts|com.android.providers.contacts
-downloads|com.android.providers.downloads
-ui|com.android.providers.downloads.ui
+Trình quản lý Tải xuống|com.android.providers.downloads
+Tệp đã tải xuống|com.android.providers.downloads.ui
 media|com.android.providers.media
 module|com.android.providers.media.module
 partnerbookmarks|com.android.providers.partnerbookmarks
 com.android.providers.partnerbookmarks.res.overlay_305|com.android.providers.partnerbookmarks.res.overlay_305
-settings|com.android.providers.settings
+Lưu trữ bộ nhớ|com.android.providers.settings
 com.android.providers.settings.auto_generated_rro_product__|com.android.providers.settings.auto_generated_rro_product__
 com.android.providers.settings.kddi.overlay|com.android.providers.settings.kddi.overlay
 overlay|com.android.providers.settings.overlay
-telephony|com.android.providers.telephony
+Bộ nhớ đ.thoại+tin nhắn|com.android.providers.telephony
 com.android.providers.telephony.auto_generated_characteristics_rro|com.android.providers.telephony.auto_generated_characteristics_rro
 miui|com.android.providers.telephony.overlay.miui
-userdictionary|com.android.providers.userdictionary
+Từ điển người dùng|com.android.providers.userdictionary
 provision|com.android.provision
 overlay|com.android.provision.customize.overlay
 overlay|com.android.provision.resource.overlay
-proxyhandler|com.android.proxyhandler
+ProxyHandler|com.android.proxyhandler
 quicksearchbox|com.android.quicksearchbox
 remoteprovisioner|com.android.remoteprovisioner
-rkpdapp|com.android.rkpdapp
-enabled|com.android.role.notes.enabled
+RemoteProvisioner|com.android.rkpdapp
+Notes Role enabled|com.android.role.notes.enabled
 com.android.rro.kddi.product.settings|com.android.rro.kddi.product.settings
 com.android.rro.platform.semcsettings|com.android.rro.platform.semcsettings
 com.android.rro.platform.settings|com.android.rro.platform.settings
@@ -260,18 +260,18 @@ resources|com.android.safetycenter.resources
 com.android.safetycenter.resources.overlay|com.android.safetycenter.resources.overlay
 com.android.safetycenter.styles.overlay|com.android.safetycenter.styles.overlay
 sdksandbox|com.android.sdksandbox
-se|com.android.se
+SecureElementApplication|com.android.se
 resources|com.android.server.deviceconfig.resources
-telecom|com.android.server.telecom
+Cuộc gọi điện thoại|com.android.server.telecom
 com.android.server.telecom.auto_generated_rro_product__|com.android.server.telecom.auto_generated_rro_product__
 common|com.android.server.telecom.overlay.common
 miui|com.android.server.telecom.overlay.miui
 com.android.server.telecom.platform.res.overlay.google_dialer|com.android.server.telecom.platform.res.overlay.google_dialer
 com.android.server.telecom.product.res.overlay.kddi|com.android.server.telecom.product.res.overlay.kddi
 com.android.server.telecom.res.overlay_305|com.android.server.telecom.res.overlay_305
-settings|com.android.settings
+Cài đặt|com.android.settings
 com.android.settings.auto_generated_rro_product__|com.android.settings.auto_generated_rro_product__
-Đề xuất tùy chọn cài đặt|com.android.settings.intelligence
+Gợi ý cài đặt|com.android.settings.intelligence
 com.android.settings.nfc.overlay|com.android.settings.nfc.overlay
 common|com.android.settings.overlay.common
 miui|com.android.settings.overlay.miui
@@ -281,17 +281,17 @@ com.android.settings.stamina.res.overlay|com.android.settings.stamina.res.overla
 Accessibility|com.android.settingsaccessibility
 com.android.settingsprovider.platform.overlay|com.android.settingsprovider.platform.overlay
 sharedstoragebackup|com.android.sharedstoragebackup
-shell|com.android.shell
-simappdialog|com.android.simappdialog
+Shell|com.android.shell
+Hộp thoại ứng dụng SIM|com.android.simappdialog
 com.android.smspush|com.android.smspush
 soundpicker|com.android.soundpicker
 soundrecorder|com.android.soundrecorder
 statementservice|com.android.statementservice
-stk|com.android.stk
+Ứng dụng SIM|com.android.stk
 miui|com.android.stk.overlay.miui
 Ứng dụng SIM|com.android.stk2
 Trình quản lý bộ nhớ|com.android.storagemanager
-systemui|com.android.systemui
+Giao diện người dùng hệ thống|com.android.systemui
 accessibilitymenu|com.android.systemui.accessibility.accessibilitymenu
 com.android.systemui.auto_generated_rro_product__|com.android.systemui.auto_generated_rro_product__
 overlay|com.android.systemui.deviceconfig.config.overlay
@@ -314,37 +314,37 @@ com.android.systemui.product.res.overlay.rat_icon_3g_to_hplus_non_static|com.and
 com.android.systemui.product.res.overlay.rat_icon_4g_to_4gplus_non_static|com.android.systemui.product.res.overlay.rat_icon_4g_to_4gplus_non_static
 com.android.systemui.product.res.overlay.rat_icon_e_to_2gplus_non_static|com.android.systemui.product.res.overlay.rat_icon_e_to_2gplus_non_static
 com.android.systemui.product.res.overlay.rat_icon_g_to_2g_non_static|com.android.systemui.product.res.overlay.rat_icon_g_to_2g_non_static
-com.android.systemui.product.res.overlay.rat_icon_hplus_to_3gplus_non_static|com.android.systemui.product.res.overlay.rat_icon_hplus_to_3gplus_non_static
 com.android.systemui.product.res.overlay.rat_icon_h_to_3gplus_non_static|com.android.systemui.product.res.overlay.rat_icon_h_to_3gplus_non_static
+com.android.systemui.product.res.overlay.rat_icon_hplus_to_3gplus_non_static|com.android.systemui.product.res.overlay.rat_icon_hplus_to_3gplus_non_static
 com.android.systemui.stamina.res.overlay|com.android.systemui.stamina.res.overlay
 com.android.systemui.telephony.product.res.overlay.kddi|com.android.systemui.telephony.product.res.overlay.kddi
 Dark|com.android.systemui.theme.dark
-notoserifsource|com.android.theme.font.notoserifsource
+Noto Serif / Source Sans Pro|com.android.theme.font.notoserifsource
 vivotheme|com.android.theme.icon.vivotheme
 thememanager|com.android.thememanager
 com.android.thememanager.customizethemeconfig.config.overlay|com.android.thememanager.customizethemeconfig.config.overlay
 overlay|com.android.thememanager.customthemeconfig.config.overlay
 overlay|com.android.thememanager.gliobal_config.config.overlay
-traceur|com.android.traceur
+Theo dõi hệ thống|com.android.traceur
 com.android.unisoc.phone.overlay|com.android.unisoc.phone.overlay
 com.android.unisoc.phone_hac.overlay|com.android.unisoc.phone_hac.overlay
 com.android.unisoc.telephony.server.RadioInteractorApp|com.android.unisoc.telephony.server
 updater|com.android.updater
-resources|com.android.uwb.resources
-vending|com.android.vending
+System UWB Resources|com.android.uwb.resources
+Cửa hàng Google Play|com.android.vending
 com.android.vendors.bridge.softsim|com.android.vendors.bridge.softsim
 VideoPlayer|com.android.VideoPlayer
 terminal|com.android.virtualization.terminal
 res|com.android.virtualmachine.res
-vpndialogs|com.android.vpndialogs
+VpnDialogs|com.android.vpndialogs
 Hình nền và phong cách|com.android.wallpaper
-Bộ chọn hình nền động|com.android.wallpaper.livepicker
+Trình chọn Hình nền Động|com.android.wallpaper.livepicker
 wallpaperbackup|com.android.wallpaperbackup
 wallpapercropper|com.android.wallpapercropper
 com.android.wallpaperpicker|com.android.wallpaperpicker
 dialog|com.android.wifi.dialog
 com.android.wifi.mainline.resources.overlay|com.android.wifi.mainline.resources.overlay
-resources|com.android.wifi.resources
+Các tài nguyên Wi-Fi của hệ thống|com.android.wifi.resources
 com.android.wifi.resources.overlay|com.android.wifi.resources.overlay
 common|com.android.wifi.resources.overlay.common
 com.android.wifi.resources.overlay.oplus|com.android.wifi.resources.overlay.oplus
@@ -356,15 +356,15 @@ com.android.wifi.system.mainline.resources.overlay|com.android.wifi.system.mainl
 com.android.wifi.system.resources.overlay|com.android.wifi.system.resources.overlay
 com.android.wifi.uniresources.marlin3|com.android.wifi.uniresources.marlin3
 race|com.animal.run.wild.race
-pororohouse|com.anipen.pororohouse
+PORORO World|com.anipen.pororohouse
 AppServices|com.aura.oobe.kddi
-gl|com.aura.oobe.samsung.gl
+App Recs|com.aura.oobe.samsung.gl
 daycare|com.auragames.newborn.cat.daycare
 minimap|com.autonavi.minimap
 mywonder|com.avatarlife.avatarstory.mystory.myworld.mywonder
 animalsevolution|com.azurinteractive.animalsevolution
 BabyGlowPhone|com.babyphonegames.BabyGlowPhone
-bachhoaxanh|com.bachhoaxanh
+Bách Hóa Xanh|com.bachhoaxanh
 input_mi|com.baidu.input_mi
 searchbox|com.baidu.searchbox
 account|com.bbk.account
@@ -384,14 +384,14 @@ game|com.booktopia.haven.city.world.game
 game|com.brook.haven.topia.fun.simulator.game
 catchlog|com.bsp.catchlog
 logmanager|com.bsp.logmanager
-bubbu|com.bubadu.bubbu
-bubburestaurant|com.bubadu.bubburestaurant
+Bubbu|com.bubadu.bubbu
+Restaurant|com.bubadu.bubburestaurant
 bubbuschool|com.bubadu.bubbuschool
 duddu|com.bubadu.duddu
-mimmi|com.bubadu.mimmi
-pixie|com.bubadu.pixie
+Bubbu & Mimmi|com.bubadu.mimmi
+Pixie|com.bubadu.pixie
 BarbieDreamhouse|com.budgestudios.googleplay.BarbieDreamhouse
-PawPatrolRescueWorld|com.budgestudios.googleplay.PawPatrolRescueWorld
+PawPatrol|com.budgestudios.googleplay.PawPatrolRescueWorld
 simulator|com.bus.ultimate.simulator
 cvniiotq|com.cake.diy.designer.cvniiotq
 RushHour|com.CanarySoftware.RushHour
@@ -436,21 +436,21 @@ storemanagementidle|com.corestudios.storemanagementidle
 go|com.craftman.building.craftworld.go
 ranch|com.cratergam.ranch
 simulator|com.css.jungle.lion.family.simulator
-pocketlifeworld|com.cubleopard.pocketlifeworld
+Pocket Life World|com.cubleopard.pocketlifeworld
 Shelper|com.daemon.shelper
 loggerui|com.debug.loggerui
 games|com.devgame.masha.and.bear.kids.farm.games
-friends|com.devgame.masha.and.bear.my.friends
+Bạn bè|com.devgame.masha.and.bear.my.friends
 Discord|com.discord
 Dolby Atmos|com.dolby.daxappui
 daxService|com.dolby.daxservice
-lifeworld|com.doll.lifeworld
-simulator|com.dps.naughty.rabbit.simulator
+children1111|com.doll.lifeworld
+Toca Life World|com.dps.naughty.rabbit.simulator
 read|com.dragon.read
 DramaGo|com.dramago.playview
 ANT HAL Service|com.dsi.ant.server
 game|com.dt.brooktopia.rp.game
-freefireth|com.dts.freefireth
+Free Fire|com.dts.freefireth
 avacity|com.dtwb.avacity
 remotecontroller|com.duokan.phone.remotecontroller
 reader|com.duokan.reader
@@ -471,7 +471,7 @@ Lite|com.facebook.lite
 Messenger|com.facebook.orca
 Meta Services|com.facebook.services
 Meta App Installer|com.facebook.system
-mmigroup|com.factory.mmigroup
+MMIGroup|com.factory.mmigroup
 game|com.farmbg.game
 FE ONLINE 2.0|com.fecredit.feonline
 mfc|com.felicanetworks.mfc
@@ -498,12 +498,12 @@ chicken|com.frojo.chicken
 android|com.frojo.moy4.android
 moy5|com.frojo.moy5
 moy6|com.frojo.moy6
-moy7|com.frojo.moy7
+Moy 7|com.frojo.moy7
 pug|com.frojo.pug
 Fruit Shooting- Sharp Knife|com.fullmetalgamedev.fruitshooting
 uiengine|com.funtouch.uiengine
-memecatstamagochi|com.fusionmind.memecatstamagochi
-sprunkiincredibox|com.fusionmind.sprunkiincredibox
+Meme Cat Sim: Cozy Home|com.fusionmind.memecatstamagochi
+Find It: Hidden Characters|com.fusionmind.sprunkiincredibox
 MiniMorfiMath|com.fuzzyhouse.MiniMorfiMath
 wonderwoollies|com.fuzzyhouse.wonderwoollies
 dressup|com.game.fashion.magic.princess.dressup
@@ -514,7 +514,7 @@ games|com.gamepark.vehicle.simulator.driving.games
 Joy Games|com.games.yikegames
 rp|com.gangs.survival.wars.pixel.shooter.rp
 fcmobilevn|com.garena.game.fcmobilevn
-simulator|com.ge.lovely.travelers.passengers.simulator
+Cute Passengers Pranks Games|com.ge.lovely.travelers.passengers.simulator
 simulator|com.genigames.mother.family.life.simulator
 Farm_Life_Scratch|com.gerth.Farm_Life_Scratch
 DrivingSchoolParking|com.gf.taxi.DrivingSchoolParking
@@ -525,9 +525,9 @@ talkingpocoyofree|com.gi.talkingpocoyofree
 game|com.GL.spider.superhero.fighting.game
 Glance dành cho realme|com.glance.internet
 com.gms.android.ncm.overlay.common|com.gms.android.ncm.overlay.common
-farm|com.gokids.farm
+Animal farm for kids|com.gokids.farm
 policeracing|com.gokids.policeracing
-tablet|com.gokids.tablet
+Baby Tablet|com.gokids.tablet
 setting|com.goodix.fingerprint.setting
 com.goodix.gftest|com.goodix.gftest
 Cross-Device Services|com.google.ambient.streaming
@@ -554,7 +554,7 @@ Files by Google|com.google.android.apps.nbu.files
 GPay|com.google.android.apps.nbu.paisa.user
 Ảnh|com.google.android.apps.photos
 podcasts|com.google.android.apps.podcasts
-restore|com.google.android.apps.restore
+Android Switch|com.google.android.apps.restore
 An toàn cá nhân|com.google.android.apps.safetyhub
 Google Go|com.google.android.apps.searchlite
 Trình lựa chọn công cụ tìm kiếm|com.google.android.apps.setupwizard.searchselector
@@ -581,7 +581,7 @@ miui|com.google.android.cellbroadcastreceiver.overlay.miui
 Cell Broadcast Service|com.google.android.cellbroadcastservice
 CellBroadcastServiceModuleOverlay|com.google.android.cellbroadcastservice.overlay
 miui|com.google.android.cellbroadcastservice.overlay.miui
-configupdater|com.google.android.configupdater
+ConfigUpdater|com.google.android.configupdater
 Tài nguyên kết nối hệ thống|com.google.android.connectivity.resources
 com.google.android.connectivity.resources.overlay.oplus|com.google.android.connectivity.resources.overlay.oplus
 contactkeys|com.google.android.contactkeys
@@ -592,17 +592,17 @@ com.google.android.devicelockcontroller|com.google.android.devicelockcontroller
 Files|com.google.android.documentsui
 euicc|com.google.android.euicc
 Android Services Library|com.google.android.ext.services
-shared|com.google.android.ext.shared
+Android Shared Library|com.google.android.ext.shared
 com.google.android.federatedcompute|com.google.android.federatedcompute
-feedback|com.google.android.feedback
+Tác nhân p.hồi Market|com.google.android.feedback
 Gmail|com.google.android.gm
 Gmail|com.google.android.gm.lite
-gms|com.google.android.gms
-history|com.google.android.gms.location.history
+Dịch vụ Google Play|com.google.android.gms
+Lịch sử vị trí trên Google|com.google.android.gms.location.history
 Chế độ kiểm soát của cha mẹ trên hệ thống|com.google.android.gms.supervision
 Google Sample Home Screen|com.google.android.gmsintegration
 Google|com.google.android.googlequicksearchbox
-gsf|com.google.android.gsf
+Khung Dịch vụ của Google|com.google.android.gsf
 com.google.android.health.connect.backuprestore|com.google.android.health.connect.backuprestore
 Health Connect|com.google.android.healthconnect.controller
 OsuLogin|com.google.android.hotspot2.osulogin
@@ -620,7 +620,7 @@ Tethering|com.google.android.networkstack.tethering
 TetheringConfigOverlay|com.google.android.networkstack.tethering.overlay
 Dịch vụ Google Play Protect|com.google.android.odad
 com.android.ondevicepersonalization.services.OnDevicePersonalizationApplication|com.google.android.ondevicepersonalization.services
-onetimeinitializer|com.google.android.onetimeinitializer
+Google One Time Init|com.google.android.onetimeinitializer
 com.google.android.overlay.devicelockcontroller|com.google.android.overlay.devicelockcontroller
 gmsconfig|com.google.android.overlay.gmsconfig
 com.google.android.overlay.gmsconfig.asi|com.google.android.overlay.gmsconfig.asi
@@ -645,12 +645,12 @@ com.google.android.overlay.modules.healthfitness.forframework|com.google.android
 com.google.android.overlay.modules.modulemetadata.forframework|com.google.android.overlay.modules.modulemetadata.forframework
 com.google.android.overlay.modules.permissioncontroller|com.google.android.overlay.modules.permissioncontroller
 com.google.android.overlay.modules.permissioncontroller.forframework|com.google.android.overlay.modules.permissioncontroller.forframework
-packageinstaller|com.google.android.packageinstaller
+Trình cài đặt gói|com.google.android.packageinstaller
 Google Partner Setup|com.google.android.partnersetup
-permissioncontroller|com.google.android.permissioncontroller
+Trình điều khiển quyền|com.google.android.permissioncontroller
 com.google.android.permissioncontroller.overlay.oplus|com.google.android.permissioncontroller.overlay.oplus
 Ảnh và video|com.google.android.photopicker
-recommendation|com.google.android.printservice.recommendation
+Print Service Recommendation Service|com.google.android.printservice.recommendation
 Android Auto|com.google.android.projection.gearhead
 Công cụ chọn nội dung đa phương tiện|com.google.android.providers.media.module
 RemoteProvisioner|com.google.android.rkpdapp
@@ -658,16 +658,16 @@ Tài nguyên Trung tâm An toàn của Google|com.google.android.safetycenter.re
 safetycore|com.google.android.safetycore
 com.google.android.sdksandbox|com.google.android.sdksandbox
 com.google.android.server.deviceconfig.resources|com.google.android.server.deviceconfig.resources
-setupwizard|com.google.android.setupwizard
+Thiết lập Android|com.google.android.setupwizard
 Chữ ký|com.google.android.signature
 Đồng bộ hóa lịch của Google|com.google.android.syncadapters.calendar
 contacts|com.google.android.syncadapters.contacts
 Thẻ|com.google.android.tag
-tts|com.google.android.tts
+Nhận dạng và tổng hợp giọng nói của Google|com.google.android.tts
 System UWB Resources|com.google.android.uwb.resources
 Android Developer Verifier|com.google.android.verifier
 Google TV|com.google.android.videos
-webview|com.google.android.webview
+Android System WebView|com.google.android.webview
 com.google.android.wifi.dialog|com.google.android.wifi.dialog
 Các tài nguyên Wi-Fi của hệ thống|com.google.android.wifi.resources
 common|com.google.android.wifi.resources.overlay.common
@@ -682,12 +682,12 @@ MurderCleaner|com.GPG.MurderCleaner
 games|com.grand.block.city.world.mafia.crime.games
 Green SM|com.gsm.customer
 rcs|com.gsma.rcs
-musicbeats|com.gt.kpopmonster.funny.musicbeats
+BrookTopia RP: Party|com.gt.kpopmonster.funny.musicbeats
 crime|com.gta.real.gangster.crime
 monkeyzoo|com.gtmmad.prankster.monkeyzoo
 game|com.gtmusa.naughty.bird.game
-momsim|com.h.momsim
-world|com.h.zoorassic.world
+Mother Life Simulator: Eden|com.h.momsim
+Zoo Prank 2: Jurassic Animals|com.h.zoorassic.world
 adventure|com.happyrun.panda.adventure
 game|com.happytap.mermaid.game
 #HD Video Downloader & Home|com.hdvideo.xdownloader.fastsave.xvideoplayer
@@ -720,8 +720,8 @@ activity|com.hunantv.imgo.activity
 Timo Lite|com.hwsj.lite
 Font Server|com.hy.system.fontserver
 kidsgames|com.iabuzz.animalpuzzle.kidsgames
-game|com.iam.bird.flying.prankster.game
-adventure|com.ias.puppy.seaside.adventure
+I Am Naughty Panda|com.iam.bird.flying.prankster.game
+Bluey: Seaside Adventure|com.ias.puppy.seaside.adventure
 mouse|com.ids.iam.mouse
 miui|com.iflytek.inputmethod.miui
 noisev2|com.ilitek.touchscreen.noisev2
@@ -734,23 +734,23 @@ robotmath|com.imayi.robotmath
 terraworld|com.imayi.terraworld
 IMS Device Management|com.ims.dm
 Instagram|com.instagram.android
-barcelona|com.instagram.barcelona
+Threads|com.instagram.barcelona
 nurseryrhymesfree|com.internetdesignzone.nurseryrhymesfree
 Gｶﾞｲﾄﾞ番組表DL|com.ipg.gguide.dcm_app.android
 engineermode|com.iqoo.engineermode
 games|com.iz.my.doctor.hospital.kids.world.life.town.pretend.play.games
-world|com.iz.my.tizi.town.doll.games.pretend.play.home.family.life.wonder.world
+Tizi Doll Town|com.iz.my.tizi.town.doll.games.pretend.play.home.family.life.wonder.world
 fingerprint_factorytest|com.jiiov.fingerprint_factorytest
 games|com.joongly.kids.learning.games
-PianoWhiteGo|com.joyjourney.PianoWhiteGo
+Piano White Go!|com.joyjourney.PianoWhiteGo
 Bubble Pop! - Shooter Puzzle|com.katanlabs.bubblepop
 Collect Ball - Match Em All|com.katanlabs.matchballgame
 Tile Match|com.KatanLabs.tilematchpuzzlemaster
 Word Connect Wonders Of View|com.katanlabs.wordconnectwondersofview
 Worm family - Eat em All|com.katanlabs.worm.ioeatemall
-au Initial Setting|com.kddi.android.auinitialsetting
 au Settings Menu|com.kddi.android.au_setting_menu
 au Wi-Fi Connect|com.kddi.android.au_wifi_connect2
+au Initial Setting|com.kddi.android.auinitialsetting
 au Area Quality Information Reporting Function|com.kddi.android.checker_android
 +Message(SMS)|com.kddi.android.cmail
 データお預かり|com.kddi.android.mamoru
@@ -769,10 +769,10 @@ camping|com.kigle.cocobi.camping
 flowershop|com.kigle.cocobi.flowershop
 lifeworld|com.kigle.cocobi.lifeworld
 summervacation|com.kigle.cocobi.summervacation
-toyhospital|com.kigle.cocobi.toyhospital
+Baby Toy Hospital|com.kigle.cocobi.toyhospital
 virtualpet|com.kimmysuperstarcat.virtualpet
 candycrushsaga|com.king.candycrushsaga
-simulator|com.kiwigames.sushi.simulator
+Tiệm Sushi Mơ Ước|com.kiwigames.sushi.simulator
 games|com.kkz.antistress.satisfying.relax.toys.games
 findthemall2animal|com.knbmedia.findthemall2animal
 KnoxVpnPacProcessor|com.knox.vpn.proxyhandler
@@ -789,7 +789,7 @@ com.lazada.android|com.lazada.android
 miui|com.lbe.security.miui
 overlay|com.lbe.security.miui.customizedregion.overlay
 game|com.left.right.girl.dressup.game
-lvoverseas|com.lemon.lvoverseas
+CapCut|com.lemon.lvoverseas
 LG System Resources|com.lge
 Software Update|com.lge.android.atservice
 App Updates|com.lge.appbox.client
@@ -891,7 +891,7 @@ game|com.lifetopia.rp.party.world.game
 tamadog|com.liftapp.tamadog
 com.linkedin.android|com.linkedin.android
 SchoolBoyRunaway|com.LinkedSquad.SchoolBoyRunaway
-game|com.livetopia.city.heaven.game
+Livetopia City Heaven Game|com.livetopia.city.heaven.game
 logicappkids|com.logicappkids
 AutoTest|com.longcheertel.AutoTest
 cit|com.longcheertel.cit
@@ -899,7 +899,7 @@ sarauth|com.longcheertel.sarauth
 citygame|com.lvl.giantmonster.angrygorilla.citygame
 play|com.lw.my.community.buildings.town.world.life.play
 preschoolzooanimals|com.mafooly.preschoolzooanimals
-birds|com.magisterapp.birds
+Birds|com.magisterapp.birds
 dirtyfarm|com.magisterapp.dirtyfarm
 mbmobile|com.mbmobile
 mediatek|com.mediatek
@@ -923,17 +923,17 @@ ui|com.mediatek.lbs.em2.ui
 main|com.mediatek.location.lppe.main
 mtkgeofence|com.mediatek.location.mtkgeofence
 com.mediatek.magtapp|com.mediatek.magtapp
-mdmconfig|com.mediatek.mdmconfig
-mdmlsample|com.mediatek.mdmlsample
+MDMConfig|com.mediatek.mdmconfig
+MDMLSample|com.mediatek.mdmlsample
 ui|com.mediatek.miravision.ui
 Arm GPU Game Driver|com.mediatek.mt6833.gamedriver
 MtkSettingsResOverlay|com.mediatek.MtkSettingsResOverlay
 MtkTelephonyServiceResOverlay|com.mediatek.MtkTelephonyServiceResOverlay
-gooverlay|com.mediatek.networkstack.gooverlay
-nongooverlay|com.mediatek.networkstack.nongooverlay
-overlay|com.mediatek.networkstack.overlay
-googleoverlay|com.mediatek.networkstack.tethering.googleoverlay
-overlay|com.mediatek.networkstack.tethering.overlay
+NetworkStackGoogleGoResOverlay|com.mediatek.networkstack.gooverlay
+NetworkStackGoogleResOverlay|com.mediatek.networkstack.nongooverlay
+NetworkStackResOverlay|com.mediatek.networkstack.overlay
+TetheringResOverlay|com.mediatek.networkstack.tethering.googleoverlay
+TetheringResOverlay|com.mediatek.networkstack.tethering.overlay
 omacp|com.mediatek.omacp
 plugin|com.mediatek.op01.phone.plugin
 telecom|com.mediatek.op01.telecom
@@ -953,7 +953,7 @@ overlay|com.mediatek.wifi.system.mainline.resources.overlay
 overlay|com.mediatek.wifi.system.resources.overlay
 ygps|com.mediatek.ygps
 cocoAnimePrincessDressUp|com.melemoe.cocoAnimePrincessDressUp
-patrol|com.meow.patrol
+Meow Patrol: Paws of Justice|com.meow.patrol
 global|com.metroville.global
 emag|com.mfashiongallery.emag
 com.mi.android.globalFileexplorer|com.mi.android.globalFileexplorer
@@ -968,7 +968,7 @@ health|com.mi.health
 healthglobal|com.mi.healthglobal
 makeover|com.miaworld.life.avatar.doll.dressup.design.makeover
 Liên kết với Windows|com.microsoft.appmanager
-skydrive|com.microsoft.skydrive
+OneDrive|com.microsoft.skydrive
 com.microsoftsdk.crossdeviceservicebroker|com.microsoftsdk.crossdeviceservicebroker
 service|com.milink.service
 adventure|com.minicraft.island.coin.adventure
@@ -1096,7 +1096,7 @@ Crafting and Building|com.mmircil.cnb2
 systemhelper|com.mobiletools.systemhelper
 xgen|com.mobiroo.xgen
 modemdebug|com.modemdebug
-paradise|com.moe.paradise
+Cute Animal Dream Paradise|com.moe.paradise
 simulator|com.mom.simulator
 Foundation|com.monotype.android.font.foundation
 Roboto|com.monotype.android.font.roboto
@@ -1104,7 +1104,7 @@ SamsungOne|com.monotype.android.font.samsungone
 buildingcraft|com.moon.craft.buildingcraft
 ccml|com.moonbug.ccml
 coloring|com.moonbug.coloring
-prank|com.mother.life.simulator.family.prank
+Mother Life Family Simulator|com.mother.life.simulator.family.prank
 mothersimulator3d2|com.mothersimulator3d2
 J&T Express|com.msd.JTClient
 game|com.muse.asmr.brainrot.ar.free.game
@@ -1123,8 +1123,8 @@ Dịch vụ dữ liệu cơ bản|com.nearme.statistics.rom
 mahjongtile|com.nebula.mahjongtile
 com.netflix.mediaclient|com.netflix.mediaclient
 editor|com.netvor.settings.database.editor
-BuMyBunnyVirtualPet|com.NeufOctobre.BuMyBunnyVirtualPet
-MyPandaVirtualPet|com.NeufOctobre.MyPandaVirtualPet
+Bu|com.NeufOctobre.BuMyBunnyVirtualPet
+Pu|com.NeufOctobre.MyPandaVirtualPet
 miui|com.newcall.overlay.miui
 docomo LIVE UX backup|com.nextbit.app
 game|com.ninety.night.inforest.survival.game
@@ -1186,7 +1186,7 @@ prison2024|com.obby.escape.prison2024
 games|com.ocg.virtual.police.dad.family.simulator.life.style.games
 games|com.one.cent.virtual.duck.simulator.real.duck.family.games
 adventure|com.onecent.games.virtual.grandma.simulator.granny.life.family.adventure
-friendscaperp|com.onetwo.friendscaperp
+Friendscape|com.onetwo.friendscaperp
 six|com.only.capy.parkour.up.six
 Thẻ ra vào|com.oplus.accesscard
 Trung tâm tài khoản|com.oplus.account
@@ -1329,39 +1329,39 @@ Samsung account|com.osp.app.signin
 VNeTraffic|com.ots.c08.vnetraffic
 herodash|com.outfit7.herodash
 mytalkingangela2|com.outfit7.mytalkingangela2
-mytalkingangelafree|com.outfit7.mytalkingangelafree
-mytalkinghank|com.outfit7.mytalkinghank
-mytalkingtom2|com.outfit7.mytalkingtom2
+Angela Biết Nói Của Tôi|com.outfit7.mytalkingangelafree
+Hank Biết Nói Của Tôi: Đảo Nhỏ|com.outfit7.mytalkinghank
+Tom Biết Nói Của Tôi 2|com.outfit7.mytalkingtom2
 Tom Biết Nói Của Tôi|com.outfit7.mytalkingtomfree
-mytalkingtomfriends|com.outfit7.mytalkingtomfriends
+Tom Biết Nói Của Tôi: Bạn Bè|com.outfit7.mytalkingtomfriends
 mytalkingtomfriends2|com.outfit7.mytalkingtomfriends2
-talkingangelafree|com.outfit7.talkingangelafree
-talkingben|com.outfit7.talkingben
-talkingpierrefree|com.outfit7.talkingpierrefree
-talkingtom|com.outfit7.talkingtom
+Talking Angela|com.outfit7.talkingangelafree
+Talking Ben the Dog|com.outfit7.talkingben
+Talking Pierre the Parrot|com.outfit7.talkingpierrefree
+Mèo Tom Biết Nói|com.outfit7.talkingtom
 talkingtom2free|com.outfit7.talkingtom2free
-talkingtomgoldrun|com.outfit7.talkingtomgoldrun
-ttfworld|com.outfit7.ttfworld
+Tom Biết Nói Rượt Vàng|com.outfit7.talkingtomgoldrun
+Tom Biết Nói: Thế Giới Bạn Bè|com.outfit7.ttfworld
 land|com.p.grus.mimo.land
 papotownplayground|com.papoworld.apps.papotownplayground
 simulation|com.party.school.pranks.simulation
-fun3d|com.pc.craft.school.fun3d
+Craft School 3D: Fun Simulator|com.pc.craft.school.fun3d
 vehiclemasters|com.pd.vehiclemasters
 read|com.phoenix.read
 milo|com.planetajunior.milo
 sandblox|com.playducky.sandblox
-kickthebuddy|com.playgendary.kickthebuddy
-ktb2|com.playgendary.ktb2
-ktbremaster|com.playgendary.ktbremaster
+Kick The Buddy|com.playgendary.kickthebuddy
+KickTheBuddy Forever|com.playgendary.ktb2
+KickTheBuddy|com.playgendary.ktbremaster
 free|com.playtoddlers.centralhospitalstories.free
-free|com.playtoddlers.urbancitystories.free
-house|com.pocoyo.house
+Urban City|com.playtoddlers.urbancitystories.free
+Pocoyo House|com.pocoyo.house
 DudeTheftAuto|com.PoxelStudios.DudeTheftAuto
 game|com.prank.babie.simulator.vzdfa.free.game
 simulator|com.prisoner.guard.simulator
 simulator|com.ps.gt.animal.horse.racing.simulator
 game|com.ps.monkey.crazy.prankster.game
-my_world|com.psv.vlad_and_niki.town.my_world
+My World|com.psv.vlad_and_niki.town.my_world
 supermarket|com.psv.vlad_and_nikita.supermarket
 deeeersimulator|com.pujiagames.deeeersimulator
 confuridialer|com.qti.confuridialer
@@ -1432,7 +1432,7 @@ Qualcomm Voice Assist|com.quicinc.voice.activation
 Qunar|com.Qunar
 kidsdinosaurgame|com.razmobi.kidsdinosaurgame
 playground|com.RC13B.ragdoll.survival.playground
-escape|com.rc35.runaway.boy.house.horror.monster.escape
+Runaway Boy 3: Monster Escape|com.rc35.runaway.boy.house.horror.monster.escape
 vegas|com.real.gangster.crime.city.vegas
 AiEngine|com.realme.aiengine
 Nhạc|com.realme.as.music
@@ -1441,8 +1441,8 @@ Chế độ đi xe|com.realme.smartdrive
 realme Community|com.realmecomm.app
 realme Store|com.realmestore.app
 ORoaming|com.redteamobile.roaming
-village|com.res.masha.bear.fun.village
-sim|com.rhg.school.beat.party.virtual.citylife.socialroleplay.pixelcraft.sim
+Masha and the Bear Fun Village|com.res.masha.bear.fun.village
+School Master Craft: Life Sim|com.rhg.school.beat.party.virtual.citylife.socialroleplay.pixelcraft.sim
 ringclip|com.ringclip
 meenagame2|com.riseuplabs.meenagame2
 Roblox|com.roblox.client
@@ -1547,7 +1547,7 @@ Chăm sóc thiết bị|com.samsung.android.lool
 Continuity Service|com.samsung.android.mcfds
 Samsung Multi Connectivity|com.samsung.android.mcfserver
 Gọi & nhắn tin trên thiết bị khác|com.samsung.android.mdecservice
-Knox Core Service|com.samsung.android.mdm
+MDMApp|com.samsung.android.mdm
 Liên kết với Dịch vụ Windows|com.samsung.android.mdx
 Kết nối Chia sẻ nhanh|com.samsung.android.mdx.kit
 Tin nhắn|com.samsung.android.messaging
@@ -1609,12 +1609,12 @@ SVC Agent|com.samsung.android.svcagent
 Dịch vụ Galaxy Themes|com.samsung.android.themecenter
 Galaxy Themes|com.samsung.android.themestore
 Time Zone Updater|com.samsung.android.timezone.autoupdate_O
-uds|com.samsung.android.uds
+Chế độ Siêu tiết kiệm dữ liệu|com.samsung.android.uds
 VexFwkService|com.samsung.android.vexfwk.service
 Trình phát video|com.samsung.android.video
 Bixby Vision|com.samsung.android.visionintelligence
 Samsung Visual Cloud Core|com.samsung.android.visual.cloudcore
-visualars|com.samsung.android.visualars
+Smart Touch Call|com.samsung.android.visualars
 com.samsung.android.voc|com.samsung.android.voc
 Hiệu ứng video|com.samsung.android.vtcamerasettings
 Samsung Wallpaper|com.samsung.android.wallpaper.live
@@ -1642,7 +1642,7 @@ GPUWatch|com.samsung.gpuwatchapp
 KT Hidden Menu|com.samsung.hidden.KT
 com.samsung.hidden.LGU|com.samsung.hidden.LGU
 SKT Hidden Menu|com.samsung.hidden.SKT
-smk|com.samsung.ims.smk
+SimMobilityKit|com.samsung.ims.smk
 Gestural Navigation Bar|com.samsung.internal.systemui.navbar.gestural_no_hint
 Gestural Navigation Bar|com.samsung.internal.systemui.navbar.sec_gestural
 Gestural Navigation Bar|com.samsung.internal.systemui.navbar.sec_gestural_no_hint
@@ -1660,32 +1660,32 @@ CSC|com.samsung.sec.android.application.csc
 TEEgrisTuiService|com.samsung.sec.android.teegris.tui_service
 com.samsung.slsi.telephony.silentlogging|com.samsung.slsi.telephony.silentlogging
 Công cụ văn bản sang giọng nói Samsung|com.samsung.SMT
-lang_de_de_f00|com.samsung.SMT.lang_de_de_f00
-lang_en_gb_f00|com.samsung.SMT.lang_en_gb_f00
+SamsungTTS German Default voice 1 - Classic|com.samsung.SMT.lang_de_de_f00
+SamsungTTS UK English Default voice 1 - Classic|com.samsung.SMT.lang_en_gb_f00
 SamsungTTS US English Voice 1|com.samsung.SMT.lang_en_us_l03
-lang_es_es_f00|com.samsung.SMT.lang_es_es_f00
+SamsungTTS Spanish Default voice 1 - Classic|com.samsung.SMT.lang_es_es_f00
 SamsungTTS Mexican Spanish Voice 1|com.samsung.SMT.lang_es_mx_f00
-lang_es_us_f00|com.samsung.SMT.lang_es_us_f00
-lang_fr_fr_f00|com.samsung.SMT.lang_fr_fr_f00
-lang_hi_in_f00|com.samsung.SMT.lang_hi_in_f00
-lang_it_it_f00|com.samsung.SMT.lang_it_it_f00
+SamsungTTS US Spanish Default voice 1|com.samsung.SMT.lang_es_us_f00
+SamsungTTS French Default voice 1 - Classic|com.samsung.SMT.lang_fr_fr_f00
+SamsungTTS Hindi Voice 1|com.samsung.SMT.lang_hi_in_f00
+SamsungTTS Italian Default voice 1 - Classic|com.samsung.SMT.lang_it_it_f00
 SamsungTTS 한국어|com.samsung.SMT.lang_ko_kr_r00
-lang_pl_pl_f00|com.samsung.SMT.lang_pl_pl_f00
+SamsungTTS Polish Voice 1|com.samsung.SMT.lang_pl_pl_f00
 SamsungTTS Brazilian Portuguese Default voice 1 - Classic|com.samsung.SMT.lang_pt_br_f00
-lang_ru_ru_f00|com.samsung.SMT.lang_ru_ru_f00
-lang_th_th_f00|com.samsung.SMT.lang_th_th_f00
-lang_vi_vn_f00|com.samsung.SMT.lang_vi_vn_f00
+SamsungTTS Russian Voice 1|com.samsung.SMT.lang_ru_ru_f00
+SamsungTTS Thai Voice 1|com.samsung.SMT.lang_th_th_f00
+SamsungTTS Vietnamese Voice 1|com.samsung.SMT.lang_vi_vn_f00
 com.samsung.sree|com.samsung.sree
 C.chuyện trong Bộ s.tập|com.samsung.storyservice
 meituan|com.sankuai.meituan
 simulator|com.sc.hz.car.drriving.parking.racing.schoolcar.simulator
 runawaygames|com.schoolboy.houseescape.runawaygames
-aftersalecamera|com.sec.android.app.aftersalecamera
+AfterSaleCalibration|com.sec.android.app.aftersalecamera
 Samsung Checkout|com.sec.android.app.billing
 Bluetooth Agent|com.sec.android.app.bluetoothagent
 BluetoothTest|com.sec.android.app.bluetoothtest
 Máy ảnh|com.sec.android.app.camera
-camerasaver|com.sec.android.app.camerasaver
+com.android.camerasaver.CameraSaverApp|com.sec.android.app.camerasaver
 ChromeCustomizations|com.sec.android.app.chromecustomizations
 Đồng hồ|com.sec.android.app.clockpackage
 Automation Test|com.sec.android.app.DataCreate
@@ -1698,14 +1698,14 @@ Kính lúp|com.sec.android.app.magnifier
 File của bạn|com.sec.android.app.myfiles
 DRParser Mode|com.sec.android.app.parser
 Perso|com.sec.android.app.personalization
-com.sec.android.app.popupcalculator|com.sec.android.app.popupcalculator
+Máy tính|com.sec.android.app.popupcalculator
 com.sec.android.app.qsfastpairoverlay|com.sec.android.app.qsfastpairoverlay
 Công cụ|com.sec.android.app.quicktool
 PhoneNumberService|com.sec.android.app.RilPhoneNumberService
 ringtonebackup|com.sec.android.app.ringtoneBR
 Chia sẻ khẩn cấp|com.sec.android.app.safetyassurance
 Galaxy Store|com.sec.android.app.samsungapps
-com.sec.android.app.sbrowser|com.sec.android.app.sbrowser
+Samsung Browser|com.sec.android.app.sbrowser
 Samsung Internet|com.sec.android.app.sbrowser.lite
 Hướng dẫn cài đặt Samsung|com.sec.android.app.SecSetupWizard
 Service mode|com.sec.android.app.servicemodeapp
@@ -1716,7 +1716,7 @@ Hiệu ứng và chất lượng âm thanh|com.sec.android.app.soundalive
 SysScope|com.sec.android.app.sysscope
 Sửa tài nguyên Samsung|com.sec.android.app.ve.vebgm
 Studio|com.sec.android.app.vepreload
-com.sec.android.app.voicenote|com.sec.android.app.voicenote
+Máy ghi âm|com.sec.android.app.voicenote
 VolumeMonitorProvider|com.sec.android.app.volumemonitorprovider
 WallpaperPicker|com.sec.android.app.wallpaperchooser
 WlanTest|com.sec.android.app.wlantest
@@ -1788,19 +1788,19 @@ cat|com.sinyee.babybus.cat
 city|com.sinyee.babybus.city
 global|com.sinyee.babybus.cube.global
 designer|com.sinyee.babybus.designer
-foodstreetII|com.sinyee.babybus.foodstreetII
+Nấu Ăn|com.sinyee.babybus.foodstreetII
 foodstuffII|com.sinyee.babybus.foodstuffII
 holiday|com.sinyee.babybus.holiday
-initiation|com.sinyee.babybus.initiation
+Sách Tô Màu|com.sinyee.babybus.initiation
 learning|com.sinyee.babybus.kidsgames.safety.education.learning
 magichouse|com.sinyee.babybus.magichouse
 marketIII|com.sinyee.babybus.marketIII
-marketIV|com.sinyee.babybus.marketIV
+Town: Đường Phố|com.sinyee.babybus.marketIV
 meet|com.sinyee.babybus.meet
 navigation|com.sinyee.babybus.navigation
-police|com.sinyee.babybus.police
+Nhật Ký Thám Tử|com.sinyee.babybus.police
 policemen|com.sinyee.babybus.policemen
-global|com.sinyee.babybus.recommendapp.global
+BabyBus|com.sinyee.babybus.recommendapp.global
 restaurant|com.sinyee.babybus.restaurant
 safetytips|com.sinyee.babybus.safetytips
 townhospital|com.sinyee.babybus.townhospital
@@ -1821,8 +1821,8 @@ Syrup|com.skt.skaf.OA00026910
 SmartPush|com.skt.skaf.OA00199800
 ClientManager|com.skt.skaf.OA00412131
 Bill Letter|com.skt.smartbill
-TMAP|com.skt.tmap.ku
 T Service|com.skt.t_smart_charge
+TMAP|com.skt.tmap.ku
 T world|com.sktelecom.minit
 initial|com.sktelecom.myinitial
 Smartcard Service|com.sktelecom.smartcard.SmartcardService
@@ -1831,8 +1831,8 @@ T deal|com.sktelecom.tdeal
 T ID|com.sktelecom.tid
 com.sktelecom.vcoloring|com.sktelecom.vcoloring
 Parkour|com.Slap.Tower.Troll.Parkour
-game|com.sleep.panda.adventure.game
-babysharkfind|com.smartstudygames.babysharkfind
+Panda Forest Rescue|com.sleep.panda.adventure.game
+Pinkfong Spot the difference|com.smartstudygames.babysharkfind
 gifmaker|com.smile.gifmaker
 CameraKit Plugin|com.snap.camerakit.plugin.v1
 xiaomi|com.sohu.inputmethod.sogou.xiaomi
@@ -1989,23 +1989,23 @@ Vị trí nhà mạng|com.spreadtrum.proxy.nfwlocation
 SGPS|com.spreadtrum.sgps
 updater|com.sprint.ce.updater
 game|com.sprunki.mod.horror.incredibox.monster.beats.music.game
-phase|com.sprunki.mod.horror.incredibox.monster.beats.music.phase
+Sprunki All Phases Beatbox|com.sprunki.mod.horror.incredibox.monster.beats.music.phase
 news|com.ss.android.article.news
 aweme|com.ss.android.ugc.aweme
 TikTok|com.ss.android.ugc.trill
 world|com.sss.ultimate.bear.adventure.world
 memerots|com.sst.Findtheitalian.memerots
-googleplay|com.storytoys.lego.duplo.world.kids.play.free.friends.animals.android.googleplay
+DUPLO WORLD|com.storytoys.lego.duplo.world.kids.play.free.friends.animals.android.googleplay
 wbb|com.sundaytoz.astove.wbb
 world|com.swell.kids.learning.baby.games.lio.world
 cow|com.t2v.scary.cow
 Vòng quay hình nền|com.taboola.scoop
 pocket|com.taketop.monster.world.pocket
 happyjuan|com.talkingjuan.trollcat.happyjuan
-funtalkinggames|com.talkingmonkey.funtalkinggames
+Talking Monkey|com.talkingmonkey.funtalkinggames
 idlefish|com.taobao.idlefish
 taobao|com.taobao.taobao
-cailloudaygamesforkids|com.taptaptales.cailloudaygamesforkids
+A day with Caillou|com.taptaptales.cailloudaygamesforkids
 Nhận dạng các số không xác định|com.ted.number
 WeChat|com.tencent.mm
 爆走ドリフターズ|com.tencent.qqspmi
@@ -2035,12 +2035,12 @@ smolsies2|com.tutotoons.app.smolsies2
 free|com.tutotoons.app.smolsiesmycutepethouse.free
 games|com.tvf.anti.stress.relaxing.mini.games
 Twitter|com.twitter.android
-monkey|com.u1.prank.school.monkey
+Monkey Student School Prank|com.u1.prank.school.monkey
 Uber|com.ubercab
 UCMobile|com.UCMobile
 UC Browser|com.UCMobile.intl
 life|com.um.brooktopia.city.life
-uni|com.unicc.uni
+Uni|com.unicc.uni
 mi|com.unionpay.tsmservice.mi
 unisoc system|com.unisoc
 Uni Wi-Fi|com.unisoc.android.wifi
@@ -2128,7 +2128,7 @@ Laban Key|com.vng.inputmethod.labankey
 playtogether|com.vng.playtogether
 VNeID|com.vnid
 Agribank3g|com.vnpay.Agribank3g
-bidv|com.vnpay.bidv
+SmartBanking|com.vnpay.bidv
 VPBank NEO|com.vnpay.vpbankonline
 VOVO|com.vovo.shopping
 soup|com.vtconline.cats.soup
@@ -2168,6 +2168,7 @@ fused|com.xiaomi.location.fused
 macro|com.xiaomi.macro
 market|com.xiaomi.market
 metoknlp|com.xiaomi.metoknlp
+mi_connect_service|com.xiaomi.mi_connect_service
 miaudiovisual|com.xiaomi.miaudiovisual
 speech|com.xiaomi.mibrain.speech
 sdk|com.xiaomi.micloud.sdk
@@ -2177,7 +2178,6 @@ minigame|com.xiaomi.minigame
 com.xiaomi.mipicks|com.xiaomi.mipicks
 mirror|com.xiaomi.mirror
 misettings|com.xiaomi.misettings
-mi_connect_service|com.xiaomi.mi_connect_service
 mtb|com.xiaomi.mtb
 otrpbroker|com.xiaomi.otrpbroker
 payment|com.xiaomi.payment
@@ -2207,10 +2207,10 @@ MMI|com.yha.factory
 RuntimeTest|com.yha.runtime
 office|com.yozo.vivo.office
 RiotBuster|com.YsoCorp.RiotBuster
-com.zing.mp3|com.zing.mp3
+Zing MP3|com.zing.mp3
 Zalo|com.zing.zalo
 minigames|dinoworld.dinosaur.coloring.dinopark.book.educational.games.kids.toddlers.dino.animals.minigames
-camera|ftel.cmr.camera
+FPT Camera|ftel.cmr.camera
 Timo|io.lifestyle.plus
 au PAY|jp.auone.wallet
 TV|jp.co.fsi.fs1seg
@@ -2258,7 +2258,7 @@ Wavve|kr.co.captv.pooqV2
 bebefinnphone_android_googlemarket|kr.co.smartstudy.bebefinnphone_android_googlemarket
 lgt.call|lgt.call
 app|me.pou.app
-mix|meme.cute.beats.fun.music.maker.pank.mix
+Meme Cute Beats|meme.cute.beats.fun.music.maker.pank.mix
 mc|mini.block.craft.free.mc
 plugin|miui.systemui.plugin
 ACB ONE|mobile.acb.com.vn
@@ -2266,7 +2266,7 @@ Quà tặng VIP|mwg.tgdd.loyalty
 free|mytown.firestation.free
 police|mytown.police
 vietnames|net.appgroup.kids.vietnames
-fun|obby.minigames.fun
+Steal It Games: Obby Parkour|obby.minigames.fun
 Hệ thống Android|oplus
 oplus.frameworkres.overlay.display.product|oplus.frameworkres.overlay.display.product
 XX88|org.chromium.webapk.a795b283ac4f8eb2b_v2
@@ -2298,9 +2298,9 @@ MBS|vn.com.mbs.m24np
 app|vn.com.techcombank.bb.app
 TCB Business|vn.com.techcombank.bb.corp.app
 zalopay|vn.com.vng.zalopay
-fptlife|vn.fpt.fptlife
+FPT Life|vn.fpt.fptlife
 Home Credit|vn.homecredit.capp
 VTVgo|vn.vtv.vtvgo
 crafts|wolfoo.design.handmade.crafts
-games|wolfoo.kindergarten.kids.learning.games
+Wolfoo Kindergarten|wolfoo.kindergarten.kids.learning.games
 CAKE BANK|xyz.be.cake
