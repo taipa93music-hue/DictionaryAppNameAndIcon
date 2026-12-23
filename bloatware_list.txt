@@ -1,196 +1,196 @@
-Mi Home|com.xiaomi.smarthome
+Kachi|chat.bithouse.kachi
 WPS Office|cn.wps.moffice_eng
-Xiaomi Community|com.mi.global.bbs
-Báo Mới|com.epi
-LinkedIn|com.linkedin.android
-Google TV|com.google.android.videos
-Spotify|com.spotify.music
-Game Center|com.xiaomi.glgm
-Amazon Shopping|com.amazon.mShop.android.shopping
-Booking.com|com.booking
-Mi Store|com.mi.global.shop
-Netflix|com.netflix.mediaclient
-YouTube Music|com.google.android.apps.youtube.music
-Google One|com.google.android.apps.subscriptions.red
-Mi Coin|com.xiaomi.payment
-유독|com.lguplus.mobile.pogg
-뮤직벨링|com.lgu
-VIBE|com.naver.vibe
-V 컬러링|com.sktelecom.vcoloring
-U+크루콜|com.lguplus.conference
-U+스팸전화알림|com.lguplus.spamcallnoti
-U+스마트홈|com.lguplus.homeiot
-U+모바일매니저|lgt.call
-Tin tức Samsung|com.samsung.android.app.spage
-SmartThings|com.samsung.android.oneconnect
-Samsung Wallet|com.samsung.android.spay
-Samsung Notes|com.samsung.android.app.notes
-Samsung Members|com.samsung.android.voc
-Samsung Kids|com.sec.android.app.kidshome
-Samsung Health|com.sec.android.app.shealth
-Samsung Global Goals|com.samsung.sree
-Reminder|com.samsung.android.app.reminder
-PASS|com.lguplus.smartotp
-Gaming Hub|com.samsung.android.game.gamehome
-Galaxy Wearable|com.samsung.android.app.watchmanager
-Dr.Capsule|com.estsoft.alyac
-Android System Intelligence|com.google.android.as
-Gemini|com.google.android.apps.bard
-Health Connect|com.google.android.healthconnect.controller
-Samsung Pass|com.samsung.android.samsungpass
-원스토어|com.lguplus.appstore
-원스토어 서비스|com.skt.skaf.OA00018282
-U+ Global|com.lguplus.mobile.cs
-하나핀크|com.finnq.f1
-원스토어|com.skt.skaf.A000Z00040
-에이닷|com.skt.nugu.apollo
-모바일 신분증 안전지갑|com.samsung.android.ssiframework
-TMAP|com.skt.tmap.ku
-T.động điền bằng Samsung Pass|com.samsung.android.samsungpassautofill
-T 멤버십|com.tms
-T world|com.sktelecom.minit
-T Service|com.skt.t_smart_charge
-T ID|com.sktelecom.tid
-T deal|com.sktelecom.tdeal
-SmartPush|com.skt.skaf.OA00199800
-PASS|com.sktelecom.tauth
-OK Cashbag|com.skmc.okcashbag.home_google
-NUGU|com.skt.aladdin
-Galaxy Buds|com.samsung.accessory.budsunitemgr
-FLO|skplanet.musicmate
-Bill Letter|com.skt.smartbill
-A. phone|com.skt.prod.dialer
-11st|com.elevenst
-11pay|com.elevenst.skpay
-Syrup|com.skt.skaf.OA00026910
-Nate|com.nate.android.portalmini
-Wavve|kr.co.captv.pooqV2
-Uber|com.ubercab
-initial|com.sktelecom.myinitial
-원스토어|com.kt.olleh.storefront
-마이 케이티|com.ktshow.cs
-Wearable Manager Installer|com.samsung.android.app.watchmanagerstub
-PASS|com.kt.ktauth
-KT 금융유심관리|com.kt.ollehusimmanager
-KT 고객 특화 서비스|com.kt.olleh.servicemenu
-KT service agent|com.kt.serviceagent
-KT Hidden Menu|com.samsung.hidden.KT
-HPSClient2.0 Service|com.skt.hps20client
-Gợi ý|com.samsung.android.app.tips
-App vault|com.mi.globalminusscreen
-realme Community|com.realmecomm.app
-realme Store|com.realmestore.app
-TOMORO COFFEE|com.tomoro.indonesia.android
-Meet|com.google.android.apps.tachyon
-vipaccount|com.xiaomi.vipaccount
-thirdappassistant|com.miui.thirdappassistant
-input_mi|com.baidu.input_mi
-speech|com.xiaomi.mibrain.speech
-huanji|com.miui.huanji
-health|com.mi.health
 lite|cn.wps.moffice_eng.xiaomi.lite
-news|com.ss.android.article.news
-shop|com.xiaomi.shop
-aweme|com.ss.android.ugc.aweme
-trill|com.ss.android.ugc.trill
-miui|com.iflytek.inputmethod.miui
-youpin|com.xiaomi.youpin
-Qunar|com.Qunar
-newmidrive|com.miui.newmidrive
 vipshop|com.achievo.vipshop
 Amazon Kindle|com.amazon.kindle
-Anshin Security|com.nttdocomo.android.anshinsecurity
-Disaster kit|jp.co.nttdocomo.saigaiban
-dmarket|com.nttdocomo.android.store
-docomo LIVE UX|com.nttdocomo.android.dhome
-docomo LIVE UX backup|com.nextbit.app
-あんしんフィルター for docomo|jp.co.nttdocomo.anshinmode
-コンテンツ表示（iコンシェル）|com.nttdocomo.android.iconcier_contents
-スケジュール/メモ・トルカ同期|com.nttdocomo.android.databackup
-データ保管BOX|com.nttdocomo.android.cloudstorageservice
-マクドナルド|jp.co.mcdonalds.android
-マネレコ|com.nttdocomo.android.moneyrecord
-ローソン|jp.co.lawson.android
-地図アプリダウンローダ|jp.dmapnavi.navi02
-遠隔ｻﾎﾟｰﾄ|com.rsupport.rs.activity.ntt
-d book MyShelf DL|jp.co.nttdocomo.dbook
-d Healthcare|com.nttdocomo.android.dhealthcare
-docomo Application Manager Init.|com.nttdocomo.android.applicationmanagersub
-dphoto|com.nttdocomo.android.photocollection
-dポイントクラブ|com.nttdocomo.android.dpoint
-d払い|com.nttdocomo.keitai.payment
+Amazon Shopping|com.amazon.mShop.android.shopping
+input_mi|com.baidu.input_mi
+Booking.com|com.booking
+11st|com.elevenst
+11pay|com.elevenst.skpay
+Báo Mới|com.epi
+Dr.Capsule|com.estsoft.alyac
+Osaifu-Keitai app|com.felicanetworks.mfm.main
+하나핀크|com.finnq.f1
+Gemini|com.google.android.apps.bard
+Google One|com.google.android.apps.subscriptions.red
+Meet|com.google.android.apps.tachyon
+YouTube Music|com.google.android.apps.youtube.music
+Android System Intelligence|com.google.android.as
+Android System Key Verifier|com.google.android.contactkeys
+Health Connect|com.google.android.healthconnect.controller
+Android System SafetyCore|com.google.android.safetycore
+Android Developer Verifier|com.google.android.verifier
+Google TV|com.google.android.videos
+#HD Video Downloader & Home|com.hdvideo.xdownloader.fastsave.xvideoplayer
+Timo Lite|com.hwsj.lite
+miui|com.iflytek.inputmethod.miui
 Gｶﾞｲﾄﾞ番組表DL|com.ipg.gguide.dcm_app.android
-iDアプリ|jp.id_credit_sp.android
-Instruction Manual|jp.co.ise.l03k.instructionmanual
-Jspeak|com.nttdocomo.android.voicetranslation
-My docomo|com.nttdocomo.android.mydocomo
-QMemo+|com.lge.qmemoplus
+au Settings Menu|com.kddi.android.au_setting_menu
+au Initial Setting|com.kddi.android.auinitialsetting
+au Area Quality Information Reporting Function|com.kddi.android.checker_android
+データお預かり|com.kddi.android.mamoru
+auｽﾏｰﾄﾊﾟｽ|com.kddi.android.smartpass
+My au|com.kddi.cs.app001
+au Disaster Measures|com.kddi.disasterapp
+au Market|com.kddi.market
+au Selfcare|com.kddi.selfcare.client
+PASS|com.kt.ktauth
+KT 고객 특화 서비스|com.kt.olleh.servicemenu
+원스토어|com.kt.olleh.storefront
+KT 금융유심관리|com.kt.ollehusimmanager
+KT service agent|com.kt.serviceagent
+마이 케이티|com.ktshow.cs
+Dola|com.larus.wolf
 SmartWorld|com.lge.lgworld
-ToruCa|com.nttdocomo.android.toruca
-+Message|com.nttdocomo.android.msg
-AKTアプリ|com.nttdocomo.android.kittingmanager
+QMemo+|com.lge.qmemoplus
+뮤직벨링|com.lgu
+원스토어|com.lguplus.appstore
+U+크루콜|com.lguplus.conference
+U+스마트홈|com.lguplus.homeiot
+U+ Global|com.lguplus.mobile.cs
+유독|com.lguplus.mobile.pogg
+PASS|com.lguplus.smartotp
+U+스팸전화알림|com.lguplus.spamcallnoti
+LinkedIn|com.linkedin.android
+Xiaomi Community|com.mi.global.bbs
+Mi Store|com.mi.global.shop
+App vault|com.mi.globalminusscreen
+health|com.mi.health
+huanji|com.miui.huanji
+newmidrive|com.miui.newmidrive
+thirdappassistant|com.miui.thirdappassistant
+Nate|com.nate.android.portalmini
+VIBE|com.naver.vibe
+Game Center|com.nearme.gamecenter
+Netflix|com.netflix.mediaclient
+docomo LIVE UX backup|com.nextbit.app
+docomo Authenticator|com.nttdocomo.android.accountauthenticator
+com.nttdocomo.android.anmane2|com.nttdocomo.android.anmane2
+Anshin Security|com.nttdocomo.android.anshinsecurity
 APN switching control|com.nttdocomo.android.apnsw
-App crash report|com.nttdocomo.android.bugreport
+docomo Application Manager|com.nttdocomo.android.applicationmanager
+docomo Application Manager Init.|com.nttdocomo.android.applicationmanagersub
 Area Mail|com.nttdocomo.android.areamail
 AUTO-GPS|com.nttdocomo.android.atf
 bootstart_DoCoMoInitializationSample|com.nttdocomo.android.BootCompleteInitialization
-BridgingLauncher|jp.co.nttdocomo.bridgelauncher
-com.nttdocomo.android.anmane2|com.nttdocomo.android.anmane2
-d ACCOUNT setting|com.nttdocomo.android.idmanager
-DcmIpPushAggregator|com.nttdocomo.android.pf.dcmippushaggregator
-DcmWapPushHelper|com.nttdocomo.android.pf.dcmwappush
-docomo Application Manager|com.nttdocomo.android.applicationmanager
-docomo Authenticator|com.nttdocomo.android.accountauthenticator
+App crash report|com.nttdocomo.android.bugreport
 docomo cloud settings|com.nttdocomo.android.cloudset
-docomo Data Copy|com.nttdocomo.android.sdcardbackup
-DOCOMO Initialization|com.nttdocomo.android.initialization
-docomo location information|jp.co.nttdocomo.lcsapp
-docomo location information (sub)|jp.co.nttdocomo.lcsappsub
-docomo mail|jp.co.nttdocomo.carriermail
-docomo service|com.nttdocomo.android.docomoset
+データ保管BOX|com.nttdocomo.android.cloudstorageservice
+スケジュール/メモ・トルカ同期|com.nttdocomo.android.databackup
+Osusume hint|com.nttdocomo.android.devicehelp
+d Healthcare|com.nttdocomo.android.dhealthcare
+docomo LIVE UX|com.nttdocomo.android.dhome
 dメニュー|com.nttdocomo.android.dmenu2
-Emergency mode|com.nttdocomo.android.epsmodecontrol
+docomo service|com.nttdocomo.android.docomoset
+dポイントクラブ|com.nttdocomo.android.dpoint
 Emergency mode|com.nttdocomo.android.epshome
+Emergency mode|com.nttdocomo.android.epsmodecontrol
 FeliCaRemoteLock|com.nttdocomo.android.felicaremotelock
 iコンシェル|com.nttdocomo.android.iconcier
-Moji-Henshu|com.nttdocomo.android.voiceeditor
+コンテンツ表示（iコンシェル）|com.nttdocomo.android.iconcier_contents
+d ACCOUNT setting|com.nttdocomo.android.idmanager
+DOCOMO Initialization|com.nttdocomo.android.initialization
+AKTアプリ|com.nttdocomo.android.kittingmanager
 my daiz|com.nttdocomo.android.mascot
-Osaifu-Keitai TSM Proxy|com.nttdocomo.osaifu.tsmproxy
+マネレコ|com.nttdocomo.android.moneyrecord
++Message|com.nttdocomo.android.msg
+My docomo|com.nttdocomo.android.mydocomo
 Osaifu-Keitai UIM Settings|com.nttdocomo.android.offhostcontrol
-Osusume hint|com.nttdocomo.android.devicehelp
+Software update|com.nttdocomo.android.osv
+DcmIpPushAggregator|com.nttdocomo.android.pf.dcmippushaggregator
+DcmWapPushHelper|com.nttdocomo.android.pf.dcmwappush
+Suguden|com.nttdocomo.android.phonemotion
+dphoto|com.nttdocomo.android.photocollection
 Schedule & Memo|com.nttdocomo.android.schedulememo
 ScreenLockService|com.nttdocomo.android.screenlockservice
-Software update|com.nttdocomo.android.osv
-Suguden|com.nttdocomo.android.phonemotion
+docomo Data Copy|com.nttdocomo.android.sdcardbackup
+dmarket|com.nttdocomo.android.store
+ToruCa|com.nttdocomo.android.toruca
+Moji-Henshu|com.nttdocomo.android.voiceeditor
+Jspeak|com.nttdocomo.android.voicetranslation
+d払い|com.nttdocomo.keitai.payment
+Osaifu-Keitai TSM Proxy|com.nttdocomo.osaifu.tsmproxy
+Qunar|com.Qunar
+realme Community|com.realmecomm.app
+realme Store|com.realmestore.app
+遠隔ｻﾎﾟｰﾄ|com.rsupport.rs.activity.ntt
+Galaxy Buds|com.samsung.accessory.budsunitemgr
+Samsung Notes|com.samsung.android.app.notes
+Reminder|com.samsung.android.app.reminder
+Tin tức Samsung|com.samsung.android.app.spage
+Gợi ý|com.samsung.android.app.tips
+Galaxy Wearable|com.samsung.android.app.watchmanager
+Wearable Manager Installer|com.samsung.android.app.watchmanagerstub
+Gaming Hub|com.samsung.android.game.gamehome
+SmartThings|com.samsung.android.oneconnect
+Samsung Pass|com.samsung.android.samsungpass
+T.động điền bằng Samsung Pass|com.samsung.android.samsungpassautofill
+Samsung Wallet|com.samsung.android.spay
+모바일 신분증 안전지갑|com.samsung.android.ssiframework
+Samsung Members|com.samsung.android.voc
+KT Hidden Menu|com.samsung.hidden.KT
+Samsung Global Goals|com.samsung.sree
+Samsung Kids|com.sec.android.app.kidshome
+Samsung Health|com.sec.android.app.shealth
+Tango|com.sgiggle.production
+OK Cashbag|com.skmc.okcashbag.home_google
+NUGU|com.skt.aladdin
+HPSClient2.0 Service|com.skt.hps20client
+에이닷|com.skt.nugu.apollo
+A. phone|com.skt.prod.dialer
+원스토어|com.skt.skaf.A000Z00040
+원스토어 서비스|com.skt.skaf.OA00018282
+Syrup|com.skt.skaf.OA00026910
+SmartPush|com.skt.skaf.OA00199800
+Bill Letter|com.skt.smartbill
+T Service|com.skt.t_smart_charge
+TMAP|com.skt.tmap.ku
+T world|com.sktelecom.minit
+initial|com.sktelecom.myinitial
+PASS|com.sktelecom.tauth
+T deal|com.sktelecom.tdeal
+T ID|com.sktelecom.tid
+V 컬러링|com.sktelecom.vcoloring
+取扱説明書|com.somc.sog01.onlinemanual
+Reader by Sony|com.sony.drbd.reader.other.jp
 Xperia Lounge Japan|com.sonyericsson.androidapp.sehome
-スポットリスト|jp.sony.spot.sp
 Xperiaカバー|com.sonymobile.xperia.cover
 Xperia使いこなしガイド|com.sonymobile.xperia.guide
-auｽﾏｰﾄﾊﾟｽ|com.kddi.android.smartpass
-au Disaster Measures|com.kddi.disasterapp
-au PAY|jp.auone.wallet
-My au|com.kddi.cs.app001
-au Market|com.kddi.market
-au Area Quality Information Reporting Function|com.kddi.android.checker_android
-au Selfcare|com.kddi.selfcare.client
-データお預かり|com.kddi.android.mamoru
-取扱説明書|com.somc.sog01.onlinemanual
-Osaifu-Keitai app|com.felicanetworks.mfm.main
-Reader by Sony|com.sony.drbd.reader.other.jp
-TV|jp.co.fsi.fs1seg
-遠隔操作サポート|jp.co.optim.oru
-au Initial Setting|com.kddi.android.auinitialsetting
-au Settings Menu|com.kddi.android.au_setting_menu
-Android Developer Verifier|com.google.android.verifier
-Android System Key Verifier|com.google.android.contactkeys
-vivolive|com.vivolive.app
-Kachi|chat.bithouse.kachi
-Tango|com.sgiggle.production
-#HD Video Downloader & Home|com.hdvideo.xdownloader.fastsave.xvideoplayer
-VOVO|com.vovo.shopping
-Dola|com.larus.wolf
+Spotify|com.spotify.music
+news|com.ss.android.article.news
+aweme|com.ss.android.ugc.aweme
+trill|com.ss.android.ugc.trill
+T 멤버십|com.tms
+TOMORO COFFEE|com.tomoro.indonesia.android
 Tumblr|com.tumblr
-Android System SafetyCore|com.google.android.safetycore
+Uber|com.ubercab
+vivolive|com.vivolive.app
+VOVO|com.vovo.shopping
+Game Center|com.xiaomi.glgm
+speech|com.xiaomi.mibrain.speech
+Mi Coin|com.xiaomi.payment
+shop|com.xiaomi.shop
+Mi Home|com.xiaomi.smarthome
+vipaccount|com.xiaomi.vipaccount
+youpin|com.xiaomi.youpin
+au PAY|jp.auone.wallet
+TV|jp.co.fsi.fs1seg
+Instruction Manual|jp.co.ise.l03k.instructionmanual
+ローソン|jp.co.lawson.android
+マクドナルド|jp.co.mcdonalds.android
+あんしんフィルター for docomo|jp.co.nttdocomo.anshinmode
+BridgingLauncher|jp.co.nttdocomo.bridgelauncher
+docomo mail|jp.co.nttdocomo.carriermail
+d book MyShelf DL|jp.co.nttdocomo.dbook
+docomo location information|jp.co.nttdocomo.lcsapp
+docomo location information (sub)|jp.co.nttdocomo.lcsappsub
+Disaster kit|jp.co.nttdocomo.saigaiban
+遠隔操作サポート|jp.co.optim.oru
+地図アプリダウンローダ|jp.dmapnavi.navi02
+iDアプリ|jp.id_credit_sp.android
+スポットリスト|jp.sony.spot.sp
+Wavve|kr.co.captv.pooqV2
+U+모바일매니저|lgt.call
 XX88|org.chromium.webapk.a795b283ac4f8eb2b_v2
-Timo Lite|com.hwsj.lite
-Game Center|com.nearme.gamecenter
+FLO|skplanet.musicmate
