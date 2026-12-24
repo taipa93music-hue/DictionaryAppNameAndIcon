@@ -61,6 +61,7 @@ animal|bini.games.kids.care.virtual.hospital.pet.animal
 Noob Sandbox 3D|blumgames.noob.sandbox3d
 mygrumpy|br.com.tapps.mygrumpy
 Kachi|chat.bithouse.kachi
+Antivirus+|cleaner.antivirus
 PopUp|cn.gem.android
 moffice_eng|cn.wps.moffice_eng
 lite|cn.wps.moffice_eng.xiaomi.lite
@@ -70,7 +71,9 @@ threelittlepigsfree|com.absolutist.threelittlepigsfree
 vipshop|com.achievo.vipshop
 Call of Duty|com.activision.callofduty.shooter
 Agoda|com.agoda.mobile.consumer
+AI Clean|com.ai.clean
 nursery|com.alimastudios.nursery
+SuperAI Cleaner|com.alstorageclean.phonecleaner
 game|com.am.naughty.monkey.fun.prank.game
 location|com.amap.android.location
 puzzle|com.amayasoft.puzzles.vehicles.games.kids.toddlers.puzzle
@@ -357,6 +360,7 @@ com.android.wifi.system.resources.overlay|com.android.wifi.system.resources.over
 com.android.wifi.uniresources.marlin3|com.android.wifi.uniresources.marlin3
 race|com.animal.run.wild.race
 PORORO World|com.anipen.pororohouse
+Antivirus & Security|com.antivirus.security.viruscleaner.applock
 AppServices|com.aura.oobe.kddi
 App Recs|com.aura.oobe.samsung.gl
 daycare|com.auragames.newborn.cat.daycare
@@ -401,6 +405,7 @@ clubcraft|com.candyroom.clubcraft
 ponyworld|com.candyroom.ponyworld
 game|com.cc.mother.simulator.mom.life.game
 gamerstribe|com.city.truck.parking.gamerstribe
+Phone Cleaner - AI Cleanup|com.cleanmaster.phonejunkcleaner
 Cốc Cốc|com.coccoc.trinhduyet
 Thẻ bảo hành điện tử|com.coloros.activation
 Đồng hồ|com.coloros.alarmclock
@@ -454,12 +459,14 @@ Free Fire|com.dts.freefireth
 avacity|com.dtwb.avacity
 remotecontroller|com.duokan.phone.remotecontroller
 reader|com.duokan.reader
+Duplicate Photo Cleaner|com.duplicatephoto.remover
 Platformer|com.Earthkwak.Platformer
 Bear|com.edujoy.Masha.Bear
 village|com.edujoy.smurfs.educational.village
 AlipayGphone|com.eg.android.AlipayGphone
 11st|com.elevenst
 11pay|com.elevenst.skpay
+Thư mục trống Sạch hơn|com.emptyfolder.emptyfolderremover.emptyfoldercleaner
 com.epi|com.epi
 com.estsoft.alyac|com.estsoft.alyac
 game|com.et.ultimate.bear.running.game
@@ -678,6 +685,7 @@ ARCore|com.google.ar.core
 Chép lời trực tiếp và Thông báo âm thanh|com.google.audio.hearing.visualization.accessibility.scribe
 Main components|com.google.mainline.adservices
 Support components|com.google.mainline.telemetry
+AI Cleaner - Phone Cleanup|com.gopix.cleaner.storage.ai
 MurderCleaner|com.GPG.MurderCleaner
 games|com.grand.block.city.world.mafia.crime.games
 Green SM|com.gsm.customer
@@ -743,6 +751,7 @@ Tizi Doll Town|com.iz.my.tizi.town.doll.games.pretend.play.home.family.life.wond
 fingerprint_factorytest|com.jiiov.fingerprint_factorytest
 games|com.joongly.kids.learning.games
 Piano White Go!|com.joyjourney.PianoWhiteGo
+Junk Cleaner|com.junkcleaner.phonecleaner
 Bubble Pop! - Shooter Puzzle|com.katanlabs.bubblepop
 Collect Ball - Match Em All|com.katanlabs.matchballgame
 Tile Match|com.KatanLabs.tilematchpuzzlemaster
@@ -1093,6 +1102,7 @@ wmsvc|com.miui.wmsvc
 yellowpage|com.miui.yellowpage
 editor|com.miuix.editor
 Crafting and Building|com.mmircil.cnb2
+Bậc Thầy Dọn Dẹp Điện Thoại|com.mobikeeper.global
 systemhelper|com.mobiletools.systemhelper
 xgen|com.mobiroo.xgen
 modemdebug|com.modemdebug
@@ -1106,6 +1116,7 @@ ccml|com.moonbug.ccml
 coloring|com.moonbug.coloring
 Mother Life Family Simulator|com.mother.life.simulator.family.prank
 mothersimulator3d2|com.mothersimulator3d2
+Phone Cleaner - Clean Junk|com.ms.phonecleaner.clean.junk.apps
 J&T Express|com.msd.JTClient
 game|com.muse.asmr.brainrot.ar.free.game
 restaurant|com.my.cooking.pho.restaurant
@@ -1130,6 +1141,7 @@ docomo LIVE UX backup|com.nextbit.app
 game|com.ninety.night.inforest.survival.game
 vitot|com.northasiatech.vitot
 novavis|com.novatek.novavis
+NoxSecurity|com.nox.app.security
 deltadiff|com.nt36xxxtouchscreen.deltadiff
 docomo Authenticator|com.nttdocomo.android.accountauthenticator
 DcmAccountWipeService|com.nttdocomo.android.accountwipe
@@ -1348,6 +1360,8 @@ simulation|com.party.school.pranks.simulation
 Craft School 3D: Fun Simulator|com.pc.craft.school.fun3d
 vehiclemasters|com.pd.vehiclemasters
 read|com.phoenix.read
+Phone Cleaner - Junk Cleaner|com.phone.cleaner.junkfiles.fileexplorer
+Trình dọn dẹp điện thoại: Chống vi-rút|com.phone.cleaner.junkfiles.storagecleaner
 milo|com.planetajunior.milo
 sandblox|com.playducky.sandblox
 Kick The Buddy|com.playgendary.kickthebuddy
@@ -1678,6 +1692,7 @@ SamsungTTS Vietnamese Voice 1|com.samsung.SMT.lang_vi_vn_f00
 com.samsung.sree|com.samsung.sree
 C.chuyện trong Bộ s.tập|com.samsung.storyservice
 meituan|com.sankuai.meituan
+Antivirus: Junk Cleaner, Virus|com.sas.virus.cleaner.antivirus.unusedapps
 simulator|com.sc.hz.car.drriving.parking.racing.schoolcar.simulator
 runawaygames|com.schoolboy.houseescape.runawaygames
 AfterSaleCalibration|com.sec.android.app.aftersalecamera
@@ -1835,6 +1850,7 @@ Panda Forest Rescue|com.sleep.panda.adventure.game
 Pinkfong Spot the difference|com.smartstudygames.babysharkfind
 gifmaker|com.smile.gifmaker
 CameraKit Plugin|com.snap.camerakit.plugin.v1
+SnapClean|com.snapclean.junk.cache
 xiaomi|com.sohu.inputmethod.sogou.xiaomi
 取扱説明書|com.somc.sog01.onlinemanual
 Lịch Việt|com.somestudio.lichvietnam
@@ -1973,7 +1989,9 @@ com.sonymobile.xperiaservices.res.overlay_305|com.sonymobile.xperiaservices.res.
 Xperia System Server|com.sonymobile.xperiasystemserver
 com.sonymobile.xperiasystemserver.res.overlay_305|com.sonymobile.xperiasystemserver.res.overlay_305
 Xperia VH Service|com.sonymobile.xvrservice
+Sạch nhanh - Chất tẩy rửa không gian|com.spaceclean.quickcleaner
 game|com.spider.rope.hero.fighting.wars.game
+Gỡ cài đặt|com.splendapps.shark
 com.spotify.music|com.spotify.music
 Hiệu chuẩn máy ảnh|com.sprd.cameracalibration
 EngineerMode|com.sprd.engineermode
@@ -2263,6 +2281,7 @@ mc|mini.block.craft.free.mc
 plugin|miui.systemui.plugin
 ACB ONE|mobile.acb.com.vn
 Quà tặng VIP|mwg.tgdd.loyalty
+Người dọn dẹp điện thoại|myfiles.filemanager.fileexplorer.cleaner
 free|mytown.firestation.free
 police|mytown.police
 vietnames|net.appgroup.kids.vietnames
@@ -2274,6 +2293,7 @@ ims|org.codeaurora.ims
 manager|org.ifaa.aidl.manager
 org.mipay.android.manager|org.mipay.android.manager
 Telegram|org.telegram.messenger
+Cleanup Phone|phone.speedup.cleanup
 activity|preschool.learninggame.toddler.kids.games.learning.activity
 product.lge.iwlan|product.lge.iwlan
 unicornilandia|ro.funbrite.unicornilandia
@@ -2303,4 +2323,5 @@ Home Credit|vn.homecredit.capp
 VTVgo|vn.vtv.vtvgo
 crafts|wolfoo.design.handmade.crafts
 Wolfoo Kindergarten|wolfoo.kindergarten.kids.learning.games
+HyperBoost|www.extremedroid.com.a4gltetoolkit
 CAKE BANK|xyz.be.cake
